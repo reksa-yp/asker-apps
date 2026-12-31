@@ -7,7 +7,7 @@ const vars=a=>`--d1:url(bg/${esc(a.latar)}-d1.webp);${warna(a)}`;
 const lv=n=>['d1','d2','m1','m2'].map(k=>`--${k}:url(bg/${esc(n)}-${k}.webp)`).join(';');
 const plate=(n,c='')=>`<div class="pl ${c}" style="${lv(n)}" aria-hidden="true"><i class="a"></i><i class="z"></i></div>`;
 const minta=a=>['Minta demo',wa(`Halo ASKER, saya ingin mencoba demo ${a.nama}.\n\nNama: \nNama usaha: \nKota: \n\nBoleh minta link demonya?`)];
-const aksi=a=>[...(a.demo?[minta(a)]:[]),...a.tombol];
+const aksi=a=>[...a.tombol,...(a.demo?[minta(a)]:[])];
 const punyaLayar=a=>a.layar.length||a.hp.length;
 
 /* halaman depan */

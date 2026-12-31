@@ -62,7 +62,7 @@ ${isi}
 const remah=(...x)=>({'@type':'BreadcrumbList',itemListElement:[['ASKER',''],...x].map(([name,p],i)=>({'@type':'ListItem',position:i+1,name,item:SITUS+p}))});
 
 /* beranda */
-const p=A[0],isiBeranda={plate:R.plate(p.latar),stage:`<div class="sl">${R.slide(p)}</div>`,hb:esc(R.aksi(p)[0][1]),dock:R.dock(A),cat:R.tiles(A),dv:R.perangkat(A),dl:R.daftarDok(A)};
+const p=A[0],isiBeranda={plate:R.plate(p.latar),stage:`<div class="sl">${R.slide(p)}</div>`,hb:esc(R.aksi(p)[0][1]),md:esc(R.minta(p)[1]),dock:R.dock(A),cat:R.tiles(A),dv:R.perangkat(A),dl:R.daftarDok(A)};
 const isi=home.replace(/\{\{(\w+)(?::(\w+))?\}\}/g,(m,k,n)=>n?R.plate(n):isiBeranda[k]);
 halaman({jalur:'',home:true,app:p,judul:'ASKER: aplikasi kasir, gym, laundry, dan inventaris IT',
  deskripsi:'Aplikasi kasir UMKM, manajemen gym, laundry, inventaris IT, bel otomatis, dan undangan digital buatan ASKER. Minta demo lewat WhatsApp.',isi,
@@ -76,7 +76,7 @@ const JK={ketentuan:n=>`Syarat dan ketentuan ${n}: aturan pemakaian, biaya, dan 
 for(const a of A){const S=a.seo,url=SITUS+a.id+'/',os=[a.jalan.Android&&'Android',a.jalan.Windows&&'Windows',a.jalan.Browser&&'Web'].filter(Boolean).join(', ');
  const gambar=existsSync(`og/${a.id}.jpg`)?`og/${a.id}.jpg`:'og.jpg',data=[org,remah([a.nama,a.id+'/'])];
  if(os)data.push({'@type':'SoftwareApplication','@id':url+'#aplikasi',name:a.nama,url,description:S.deskripsi,applicationCategory:S.kategori,operatingSystem:os,inLanguage:'id',image:SITUS+gambar,
-  screenshot:[...a.layar,...a.hp].map(x=>SITUS+x),featureList:a.fitur.map(x=>x[0]),publisher:{'@id':SITUS+'#asker'},...(S.harga===null?{}:{offers:{'@type':'Offer',price:S.harga,priceCurrency:'IDR'}})});
+  screenshot:[...a.layar,...a.hp].map(x=>SITUS+x),featureList:a.fitur.map(x=>x[0]),...(a.tombol[0]?.[0].startsWith('Unduh')?{downloadUrl:a.tombol[0][1]}:{}),publisher:{'@id':SITUS+'#asker'},...(S.harga===null?{}:{offers:{'@type':'Offer',price:S.harga,priceCurrency:'IDR'}})});
  if(S.tanya.length)data.push({'@type':'FAQPage',mainEntity:S.tanya.map(([q,t])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:t}}))});
  halaman({jalur:a.id+'/',app:a,judul:S.judul,deskripsi:S.deskripsi,isi:R.detail(A,a),gambar,data})}
 for(const a of[...A,R.situs])for(const k of Object.keys(R.JD))

@@ -1,6 +1,7 @@
 /* Interaksi di browser. Halamannya sendiri sudah jadi dari build.mjs. */
 {
 const {esc,wa}=R,$=i=>document.getElementById(i),H=$('hero');
+let A=[],cur=null,f='Semua';
 const rp=n=>'Rp '+n.toLocaleString('id-ID');
 const store={get(k){try{return JSON.parse(sessionStorage.getItem(k))}catch(e){return null}},set(k,v){try{sessionStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 
@@ -30,11 +31,18 @@ tanda();move();
 /* pemilih aplikasi di halaman dokumen */
 if($('pa'))$('pa').onchange=e=>{location.href=new URL(`${e.target.value}/${e.target.dataset.k}/`,document.baseURI)};
 
+/* tombol unduh CuciAja diarahkan ke APK terbaru di GitHub Releases; kalau gagal, tetap memakai tautan di apps.json */
+let apk=store.get('asker.apk');
+const pasangApk=()=>{if(!apk)return;document.querySelectorAll('a[href*="/CuciAja-"]').forEach(x=>x.href=apk);if(H){const c=A.find(a=>a.id==='cuciaja');if(c)c.tombol[0][1]=apk}};
+const cariApk=()=>{if(apk)return pasangApk();fetch('https://api.github.com/repos/reksa-yp/demo-kasirku/releases?per_page=30').then(r=>r.ok?r.json():[]).then(d=>{
+ const f=d.filter(r=>!r.draft).flatMap(r=>r.assets).filter(x=>/^CuciAja-[\d.]+\.apk$/.test(x.name)).sort((x,y)=>x.updated_at<y.updated_at?1:-1)[0];
+ if(f&&f.browser_download_url.startsWith('https://github.com/reksa-yp/')){apk=f.browser_download_url;store.set('asker.apk',apk);pasangApk()}}).catch(()=>{})};
+if(document.querySelector('a[href*="/CuciAja-"]'))cariApk();
+
 /* tautan lama seperti #pinapos atau #pinapos-privasi */
 const lawas=()=>{const m=location.hash.match(/^#(pinapos|pinagym|cuciaja|it-asset|pinaundangan|bellin|lantunin|al-quran|asker)(?:-(ketentuan|privasi|keamanan))?$/);if(m&&(m[2]||m[1]!=='asker'))location.replace(m[1]+'/'+(m[2]?m[2]+'/':''))};
 if(H){lawas();addEventListener('hashchange',lawas);
 
-let A=[],cur=null,f='Semua';
 function pick(a,arah=1){if(a===cur)return;cur=a;for(const[k,v]of[['c',a.warna],['t',a.tinta],['a',a.aksen],['d',a.diaksen]])document.documentElement.style.setProperty('--'+k,v);
  const old=H.querySelectorAll('.pl');old[old.length-1].insertAdjacentHTML('afterend',R.plate(a.latar,'new'));setTimeout(()=>old.forEach(o=>o.remove()),650);move();
  const st=$('stage'),lama=st.querySelector('.sl:not(.out)'),mundur=arah<0?' rev':'',n=document.createElement('div');
@@ -80,6 +88,6 @@ fetch('apps.json').then(r=>r.json()).then(d=>{A=d;cur=A[0];
  $('fil').innerHTML=['Semua',...new Set(A.map(a=>a.kelompok))].map(k=>`<button>${esc(k)}</button>`).join('');
  $('fil').onclick=e=>{if(e.target.tagName==='BUTTON'){f=e.target.textContent;list()}};$('q').oninput=list;
  document.querySelectorAll('#fil button').forEach(b=>b.setAttribute('aria-pressed',b.textContent===f));
- siap(S[1])}).catch(()=>H.classList.add('stop'));
+ siap(S[1]);cariApk()}).catch(()=>H.classList.add('stop'));
 }
 }
