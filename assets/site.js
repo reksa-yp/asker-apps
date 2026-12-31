@@ -31,16 +31,16 @@ tanda();move();
 /* pemilih aplikasi di halaman dokumen */
 if($('pa'))$('pa').onchange=e=>{location.href=new URL(`${e.target.value}/${e.target.dataset.k}/`,document.baseURI)};
 
-/* tombol unduh CuciAja diarahkan ke APK terbaru di GitHub Releases; kalau gagal, tetap memakai tautan di apps.json */
-let apk=store.get('asker.apk');
-const pasangApk=()=>{if(!apk)return;document.querySelectorAll('a[href*="/CuciAja-"]').forEach(x=>x.href=apk);if(H){const c=A.find(a=>a.id==='cuciaja');if(c)c.tombol[0][1]=apk}};
+/* tombol unduh PinaWash diarahkan ke APK terbaru di GitHub Releases; kalau gagal, tetap memakai tautan di apps.json */
+let apk=store.get('asker.apk.pinawash');
+const pasangApk=()=>{if(!apk)return;document.querySelectorAll('a[href*="/PinaWash-"]').forEach(x=>x.href=apk);if(H){const c=A.find(a=>a.id==='pinawash');if(c)c.tombol[0][1]=apk}};
 const cariApk=()=>{if(apk)return pasangApk();fetch('https://api.github.com/repos/reksa-yp/demo-kasirku/releases?per_page=30').then(r=>r.ok?r.json():[]).then(d=>{
- const f=d.filter(r=>!r.draft).flatMap(r=>r.assets).filter(x=>/^CuciAja-[\d.]+\.apk$/.test(x.name)).sort((x,y)=>x.updated_at<y.updated_at?1:-1)[0];
- if(f&&f.browser_download_url.startsWith('https://github.com/reksa-yp/')){apk=f.browser_download_url;store.set('asker.apk',apk);pasangApk()}}).catch(()=>{})};
-if(document.querySelector('a[href*="/CuciAja-"]'))cariApk();
+ const f=d.filter(r=>!r.draft).flatMap(r=>r.assets).filter(x=>/^PinaWash-[\d.]+\.apk$/.test(x.name)).sort((x,y)=>x.updated_at<y.updated_at?1:-1)[0];
+ if(f&&f.browser_download_url.startsWith('https://github.com/reksa-yp/')){apk=f.browser_download_url;store.set('asker.apk.pinawash',apk);pasangApk()}}).catch(()=>{})};
+if(document.querySelector('a[href*="/PinaWash-"]'))cariApk();
 
 /* tautan lama seperti #pinapos atau #pinapos-privasi */
-const lawas=()=>{const m=location.hash.match(/^#(pinapos|pinagym|cuciaja|it-asset|pinaundangan|bellin|lantunin|al-quran|asker)(?:-(ketentuan|privasi|keamanan))?$/);if(m&&(m[2]||m[1]!=='asker'))location.replace(m[1]+'/'+(m[2]?m[2]+'/':''))};
+const lawas=()=>{const m=location.hash.replace('#cuciaja','#pinawash').match(/^#(pinapos|pinagym|pinawash|it-asset|pinaundangan|bellin|lantunin|al-quran|asker)(?:-(ketentuan|privasi|keamanan))?$/);if(m&&(m[2]||m[1]!=='asker'))location.replace(m[1]+'/'+(m[2]?m[2]+'/':''))};
 if(H){lawas();addEventListener('hashchange',lawas);
 
 function pick(a,arah=1){if(a===cur)return;cur=a;for(const[k,v]of[['c',a.warna],['t',a.tinta],['a',a.aksen],['d',a.diaksen]])document.documentElement.style.setProperty('--'+k,v);
