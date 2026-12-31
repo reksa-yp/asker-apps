@@ -84,6 +84,10 @@ for(const a of[...A,R.situs])for(const k of Object.keys(R.JD))
  halaman({jalur:`${a.id}/${k}/`,app:a.warna?a:p,kelas:'solid',judul:`${JT[k]} ${a.nama}${a===R.situs?'':' | ASKER'}`,deskripsi:JK[k](a.nama),isi:R.dokumen(A,LG,a,k),indeks:a.id!=='al-quran',
   data:[org,remah(...(a===R.situs?[]:[[a.nama,a.id+'/']]),[JT[k],`${a.id}/${k}/`])]});
 
+/* alamat lama CuciAja dialihkan ke PinaWash */
+for(const k of ['',...Object.keys(R.JD).map(x=>x+'/')]){const u=SITUS+'pinawash/'+k,f='cuciaja/'+k+'index.html';mkdirSync(dirname(f),{recursive:true});
+ tulis(f,`<!DOCTYPE html>\n<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CuciAja sekarang bernama PinaWash</title><link rel="canonical" href="${u}"><meta http-equiv="refresh" content="0; url=${'../'.repeat(k?2:1)}pinawash/${k}"></head><body><p>CuciAja sekarang bernama PinaWash. <a href="${'../'.repeat(k?2:1)}pinawash/${k}">Buka halaman yang baru</a>.</p></body></html>\n`)}
+
 tulis('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${peta.map(([u,t])=>`<url><loc>${u}</loc><lastmod>${t}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 tulis('robots.txt',`User-agent: *\nAllow: /\nDisallow: /src/\n\nSitemap: ${SITUS}sitemap.xml\n`);
 console.log(peta.length,'halaman di sitemap');
