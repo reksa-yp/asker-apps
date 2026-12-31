@@ -1,0 +1,454 @@
+{
+ "asker": {
+  "ketentuan": [
+   [
+    "Tentang situs ini",
+    "Situs ini memperkenalkan aplikasi buatan ASKER. Gambar layar yang tampil memakai data contoh."
+   ],
+   [
+    "Demo aplikasi",
+    "Link demo diberikan setelah Anda menghubungi ASKER lewat WhatsApp. Pakai data contoh saat mencoba, jangan data pelanggan asli."
+   ],
+   [
+    "Harga",
+    "Harga di situs ini bisa berubah. Harga yang berlaku adalah yang disepakati sebelum Anda membayar."
+   ],
+   [
+    "Hak cipta",
+    "Nama, logo, tampilan, dan isi situs ini milik ASKER, kecuali bagian yang dinyatakan open source."
+   ]
+  ],
+  "privasi": [
+   [
+    "Data yang Anda isi",
+    "Nama dan kebutuhan yang ditulis di formulir hanya dipakai untuk menyusun pesan WhatsApp. Isinya tersimpan sementara di browser Anda dan hilang setelah tab ditutup."
+   ],
+   [
+    "Pesan WhatsApp",
+    "Pesan baru sampai ke ASKER setelah Anda menekan kirim di WhatsApp. Nomor dan isi pesan dipakai untuk membalas permintaan Anda, tidak dijual, dan tidak dibagikan untuk iklan."
+   ],
+   [
+    "Pelacakan",
+    "Situs ini tidak memasang iklan maupun alat analitik. Penyedia hosting bisa mencatat data teknis seperti alamat IP untuk menjalankan layanannya."
+   ]
+  ],
+  "keamanan": [
+   [
+    "Tanpa akun",
+    "Situs ini tidak meminta login, password, atau data pembayaran."
+   ],
+   [
+    "Hanya hubungi kontak resmi",
+    "Nomor WhatsApp resmi tercantum di bawah. Abaikan pihak lain yang meminta password, kode OTP, atau pembayaran atas nama ASKER."
+   ]
+  ]
+ },
+ "pinapos": {
+  "ketentuan": [
+   [
+    "Penggunaan",
+    "PinaPos dipakai untuk mencatat penjualan, stok, dan pesanan usaha Anda. Pemilik toko bertanggung jawab atas data yang dimasukkan dan akun kasir yang dibuat."
+   ],
+   [
+    "Biaya",
+    "Fitur dasar gratis. Sinkron antar perangkat Rp 150.000, sekali bayar untuk satu toko. Harga akhir selalu tampil sebelum Anda membayar."
+   ],
+   [
+    "Pembayaran",
+    "Pembelian di aplikasi diproses oleh Google Play dan mengikuti aturan pembayaran serta pengembalian dana Google Play."
+   ],
+   [
+    "Iklan",
+    "Versi Google Play menampilkan iklan. Iklan tidak tampil jika toko sudah membuka Sinkron atau selama masa bebas iklan."
+   ],
+   [
+    "Laporan dan pajak",
+    "Laporan di aplikasi membantu pencatatan. Periksa kembali angkanya sebelum dipakai untuk pajak atau pembukuan resmi."
+   ]
+  ],
+  "privasi": [
+   [
+    "Data yang disimpan",
+    "Produk, stok, transaksi, pengeluaran, akun kasir, pengaturan toko, dan data pelanggan yang Anda catat tersimpan di perangkat Anda."
+   ],
+   [
+    "Sinkron dan pesan lewat link",
+    "Jika sinkron diaktifkan, data dikirim ke database online khusus toko Anda. Pelanggan yang memesan lewat link mengirim nama, nomor HP, alamat, dan pesanannya ke database yang sama. Salinan pesanan dari link dihapus 30 hari setelah masuk ke aplikasi."
+   ],
+   [
+    "Iklan",
+    "Google AdMob dapat memakai ID iklan, alamat IP, dan informasi perangkat. Data toko, transaksi, dan pelanggan tidak dibagikan ke jaringan iklan."
+   ],
+   [
+    "Akun pemilik",
+    "Jika Anda menghubungkan akun Google atau email, nama, email, dan ID akun disimpan di Firebase Authentication untuk mereset password admin."
+   ],
+   [
+    "Kotak saran",
+    "Isi saran, kontak yang Anda tulis, dan info perangkat jika dicentang dikirim ke formulir Google milik ASKER."
+   ],
+   [
+    "Izin perangkat",
+    "Kamera untuk memindai barcode, Bluetooth untuk printer struk, dan internet untuk fitur online. Gambar kamera tidak disimpan."
+   ],
+   [
+    "Menghapus data",
+    "Pakai menu Kosongkan data, atau hapus aplikasinya. Akun pemilik dihapus lewat Pengaturan, Akun pemilik. Untuk data di database sinkron, hubungi ASKER. Data dihapus paling lambat 30 hari setelah permintaan diterima."
+   ]
+  ],
+  "keamanan": [
+   [
+    "Password",
+    "Password kasir disimpan dalam bentuk hash, bukan teks asli. Login dikunci sementara setelah beberapa kali gagal."
+   ],
+   [
+    "Hak akses",
+    "Kasir biasa hanya bisa membuka menu kasir. Laporan dan pengaturan khusus untuk admin."
+   ],
+   [
+    "Koneksi",
+    "Sinkron memakai HTTPS. Database toko dikunci dan hanya bisa diakses lewat aplikasi dengan kode toko."
+   ],
+   [
+    "Yang perlu Anda lakukan",
+    "Ganti password bawaan, jangan bagikan kode sambung, kunci layar perangkat, dan buat backup secara rutin."
+   ]
+  ]
+ },
+ "pinagym": {
+  "ketentuan": [
+   [
+    "Lisensi",
+    "Lisensi berlaku untuk satu gym. Aplikasi tidak boleh dijual ulang atau disalin ke gym lain tanpa izin ASKER."
+   ],
+   [
+    "Biaya dan dukungan",
+    "Harga, jumlah revisi, masa dukungan, dan biaya perubahan berikutnya disepakati lewat pesan tertulis sebelum pembayaran."
+   ],
+   [
+    "Data member",
+    "Pemilik gym bertanggung jawab atas data member dan perlu mendapat izin mereka sebelum mengirim pesan WhatsApp."
+   ],
+   [
+    "Pesan WhatsApp",
+    "Pesan dikirim dari WhatsApp di perangkat gym setelah petugas menekan kirim. Pemakaiannya mengikuti aturan WhatsApp."
+   ]
+  ],
+  "privasi": [
+   [
+    "Data yang disimpan",
+    "Nama dan nomor HP member, paket, riwayat kunjungan, transaksi, data trainer, dan gaji tersimpan di perangkat gym."
+   ],
+   [
+    "Backup online",
+    "Jika perangkat disambungkan dengan kode sambung, data disinkronkan dan dicadangkan setiap hari ke database online khusus gym tersebut."
+   ],
+   [
+    "Kamera dan printer",
+    "Kamera dipakai untuk memindai QR saat check-in. Bluetooth atau USB dipakai untuk printer dan scanner."
+   ],
+   [
+    "Menghapus data",
+    "Admin bisa menghapus member di aplikasi. Member yang ingin datanya dihapus dapat memintanya ke pengelola gym."
+   ]
+  ],
+  "keamanan": [
+   [
+    "Password",
+    "Password disimpan dalam bentuk hash. Percobaan login dibatasi dan sesi berakhir otomatis jika tidak dipakai."
+   ],
+   [
+    "Hak akses",
+    "Admin mengatur menu yang bisa dibuka kasir dan trainer. Aktivitas pengguna tercatat."
+   ],
+   [
+    "Kode sambung",
+    "Tabel database terkunci dan hanya dibuka dengan kode acak milik gym. Siapa pun yang memegang kode ini bisa membaca dan mengubah data, jadi simpan baik-baik."
+   ],
+   [
+    "Yang perlu Anda lakukan",
+    "Ganti password bawaan, nonaktifkan akun karyawan yang sudah keluar, dan sesekali coba pulihkan backup."
+   ]
+  ]
+ },
+ "cuciaja": {
+  "ketentuan": [
+   [
+    "Penggunaan",
+    "CuciAja dipakai untuk mencatat order laundry, pembayaran, dan status cucian. Pemilik laundry bertanggung jawab atas data dan layanan kepada pelanggannya."
+   ],
+   [
+    "Biaya",
+    "Gratis tanpa biaya bulanan. Dukungan lewat Saweria bersifat sukarela."
+   ],
+   [
+    "Kehilangan atau kerusakan cucian",
+    "Hal ini menjadi urusan laundry dan pelanggannya. CuciAja hanya alat pencatatan."
+   ],
+   [
+    "Perubahan aplikasi",
+    "Fitur bisa ditambah atau diubah lewat pembaruan."
+   ]
+  ],
+  "privasi": [
+   [
+    "Data yang disimpan",
+    "Nama, nomor HP, order, dan pembayaran pelanggan tersimpan di perangkat Anda. ASKER tidak menerima data tersebut."
+   ],
+   [
+    "WhatsApp",
+    "Kabar cucian diteruskan ke WhatsApp setelah Anda menekan tombolnya."
+   ],
+   [
+    "Menghapus data",
+    "Hapus data dari aplikasi, atau hapus aplikasinya dari perangkat. Data yang tidak dibackup tidak bisa dikembalikan."
+   ]
+  ],
+  "keamanan": [
+   [
+    "Password",
+    "Password akun disimpan dalam bentuk hash. Login dikunci sekitar 10 menit setelah beberapa kali gagal."
+   ],
+   [
+    "Data hanya di satu perangkat",
+    "Versi Android menyimpan data di HP itu saja. Jika HP hilang atau rusak, data hanya bisa dipulihkan dari backup."
+   ],
+   [
+    "Yang perlu Anda lakukan",
+    "Ganti password bawaan, buat backup rutin, dan simpan salinannya di luar HP."
+   ]
+  ]
+ },
+ "it-asset": {
+  "ketentuan": [
+   [
+    "Lisensi",
+    "Aplikasi ini memakai lisensi MIT. Anda boleh memakai, mengubah, dan membagikannya selama pemberitahuan lisensinya disertakan."
+   ],
+   [
+    "Tanpa jaminan",
+    "Aplikasi disediakan apa adanya. Uji dulu di lingkungan Anda sebelum dipakai untuk pekerjaan harian."
+   ],
+   [
+    "Jasa pemasangan",
+    "Pemasangan dan penyesuaian oleh ASKER adalah layanan terpisah. Cakupan dan biayanya disepakati lebih dulu."
+   ],
+   [
+    "Pemantauan jaringan",
+    "Fitur jaringan dan CCTV hanya boleh dipakai pada perangkat yang Anda kelola atau yang sudah memberi izin."
+   ]
+  ],
+  "privasi": [
+   [
+    "Data yang disimpan",
+    "Data karyawan, aset, tiket, foto lampiran, dan obrolan tersimpan di server milik perusahaan Anda. ASKER tidak menerima data tersebut."
+   ],
+   [
+    "Pengelola data",
+    "Perusahaan yang memasang aplikasi menentukan siapa yang boleh melihat data dan berapa lama data disimpan."
+   ],
+   [
+    "Kamera",
+    "Kamera dipakai untuk memindai label QR dan melampirkan foto, setelah pengguna mengizinkannya."
+   ]
+  ],
+  "keamanan": [
+   [
+    "Perlindungan bawaan",
+    "Percobaan login dibatasi, penghapusan data dilindungi dari permintaan palsu, dan folder unggahan tidak bisa menjalankan skrip."
+   ],
+   [
+    "Obrolan grup",
+    "Pesan obrolan disimpan terenkripsi dengan AES-256."
+   ],
+   [
+    "Password PC",
+    "Username dan password PC di data aset tersimpan sebagai teks biasa supaya bisa dibaca tim IT. Isi hanya jika diperlukan dan batasi akun admin."
+   ],
+   [
+    "Yang perlu Anda lakukan",
+    "Hapus install.php setelah pemasangan, pakai HTTPS jika dibuka dari internet, dan simpan backup di tempat terpisah."
+   ]
+  ]
+ },
+ "pinaundangan": {
+  "ketentuan": [
+   [
+    "Biaya",
+    "Rp 25.000, sekali bayar untuk satu undangan. Akun dan jatah undangan aktif setelah ASKER memeriksa bukti pembayaran."
+   ],
+   [
+    "Isi undangan",
+    "Anda bertanggung jawab atas teks, foto, dan musik yang diunggah. Pastikan Anda berhak memakainya dan orang di dalam foto setuju."
+   ],
+   [
+    "Masa tayang",
+    "Undangan beserta filenya dapat dihapus mulai 7 hari setelah acara selesai. Simpan foto dan ucapan yang ingin Anda miliki sebelum itu."
+   ],
+   [
+    "Isi yang dilarang",
+    "Undangan palsu, penipuan, dan isi yang melanggar hukum bisa dihapus dan akunnya dinonaktifkan."
+   ]
+  ],
+  "privasi": [
+   [
+    "Data pembuat undangan",
+    "Nama, email, isi undangan, foto, musik, dan bukti pembayaran disimpan di layanan database online Supabase."
+   ],
+   [
+    "Data tamu",
+    "Nama tamu ada di dalam link undangan. Ucapan dan konfirmasi hadir disimpan bersama undangan."
+   ],
+   [
+    "Siapa yang bisa melihat",
+    "Undangan bisa dibuka oleh siapa pun yang memiliki linknya. Jangan cantumkan informasi yang tidak ingin diketahui umum."
+   ],
+   [
+    "Pembayaran",
+    "Pembayaran diproses oleh Saweria. ASKER hanya menerima bukti yang Anda unggah."
+   ],
+   [
+    "Menghapus data",
+    "Hapus undangan dari akun Anda, atau hubungi ASKER untuk menghapus akun beserta filenya."
+   ]
+  ],
+  "keamanan": [
+   [
+    "Akses data",
+    "Aturan di database membatasi pengguna agar hanya bisa mengubah undangannya sendiri. Admin ASKER bisa membuka semua undangan untuk pengelolaan."
+   ],
+   [
+    "Bukti pembayaran",
+    "Foto bukti disimpan di folder privat yang hanya bisa dibuka pemiliknya dan admin."
+   ],
+   [
+    "Yang perlu Anda lakukan",
+    "Pakai password yang tidak dipakai di tempat lain. Periksa nomor rekening hadiah di undangan sebelum membagikannya."
+   ]
+  ]
+ },
+ "bellin": {
+  "ketentuan": [
+   [
+    "Penggunaan",
+    "BELLin gratis untuk kantor, pabrik, dan sekolah."
+   ],
+   [
+    "Bukan alarm darurat",
+    "Jangan jadikan BELLin satu-satunya tanda kebakaran, evakuasi, atau keselamatan. Bel tidak berbunyi jika komputer mati, tidur, atau speakernya bermasalah."
+   ],
+   [
+    "File suara",
+    "Pastikan Anda berhak memakai file audio yang dimasukkan."
+   ],
+   [
+    "Tanpa jaminan",
+    "Periksa jadwal dan suara setelah memasang atau memperbarui aplikasi."
+   ]
+  ],
+  "privasi": [
+   [
+    "Data yang disimpan",
+    "Jadwal, grup shift, hari libur, audio, dan catatan aktivitas tersimpan di komputer Anda. ASKER tidak menerima data tersebut."
+   ],
+   [
+    "Koneksi internet",
+    "BELLin menghubungi GitHub untuk memeriksa versi baru saat dibuka dan setiap 6 jam. GitHub dapat mencatat alamat IP komputer."
+   ],
+   [
+    "Menghapus data",
+    "Hapus folder data BELLin. Lokasinya bisa dibuka dari menu Pengaturan."
+   ]
+  ],
+  "keamanan": [
+   [
+    "Tetap berjalan tanpa internet",
+    "Jadwal dan suara tidak bergantung pada server luar."
+   ],
+   [
+    "Unduhan resmi",
+    "Pasang BELLin hanya dari link di situs ini atau dari halaman rilis resminya."
+   ],
+   [
+    "Yang perlu Anda lakukan",
+    "Batasi siapa yang bisa memakai komputer bel, buat backup konfigurasi, dan matikan mode tidur komputer."
+   ]
+  ]
+ },
+ "lantunin": {
+  "ketentuan": [
+   [
+    "Penggunaan",
+    "Lantunin gratis untuk hiburan pribadi. Dukungan lewat Saweria bersifat sukarela."
+   ],
+   [
+    "Lagu dan hak cipta",
+    "Anda bertanggung jawab atas file lagu yang dibuka. Untuk pertunjukan umum atau usaha karaoke, urus izin lagunya sendiri."
+   ],
+   [
+    "YouTube",
+    "Video diputar lewat pemutar resmi YouTube dan mengikuti ketentuan YouTube. Lantunin tidak terafiliasi dengan YouTube."
+   ],
+   [
+    "Lirik otomatis",
+    "Lirik buatan AI bisa salah. Periksa sebelum dipakai."
+   ]
+  ],
+  "privasi": [
+   [
+    "File lagu",
+    "File lagu diproses di perangkat Anda dan tidak diunggah."
+   ],
+   [
+    "Mikrofon",
+    "Mikrofon hanya aktif setelah Anda menyalakannya. Suara tidak dikirim ke ASKER."
+   ],
+   [
+    "YouTube dan Google",
+    "Kata pencarian dan pemutaran video diproses oleh YouTube, yang dapat mencatat alamat IP dan memakai cookie sesuai kebijakan privasi Google."
+   ],
+   [
+    "Menghapus data",
+    "Bersihkan data situs di browser, atau hapus aplikasinya dari HP."
+   ]
+  ],
+  "keamanan": [
+   [
+    "Tanpa akun",
+    "Lantunin tidak meminta login atau data pembayaran."
+   ],
+   [
+    "Aplikasi Android",
+    "Pasang APK hanya dari link resmi. Android bisa menampilkan peringatan karena aplikasi ini tidak dipasang lewat Play Store."
+   ],
+   [
+    "Yang perlu Anda lakukan",
+    "Pasang pembaruan saat muncul pemberitahuan, dan matikan izin mikrofon jika tidak dipakai."
+   ]
+  ]
+ },
+ "al-quran": {
+  "ketentuan": [
+   [
+    "Status",
+    "Aplikasi ini masih disiapkan. Ketentuan lengkap ditulis sebelum aplikasinya dibuka untuk umum."
+   ],
+   [
+    "Teks Al-Quran",
+    "Sumber teks, bacaan Latin, dan terjemahan akan dicantumkan. Bacaan Latin hanya alat bantu dan tidak menggantikan tulisan Arabnya."
+   ]
+  ],
+  "privasi": [
+   [
+    "Status",
+    "Belum ada data yang dikumpulkan karena aplikasinya belum tersedia. Kebijakan ini diperbarui sebelum rilis."
+   ]
+  ],
+  "keamanan": [
+   [
+    "Status",
+    "Jangan memasang aplikasi yang mengaku sebagai versi ini sebelum ada link resmi di situs ASKER."
+   ]
+  ]
+ }
+}
