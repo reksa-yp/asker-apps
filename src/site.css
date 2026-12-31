@@ -151,3 +151,4 @@ footer .c{color:#b9bec2;font-size:14px;padding-bottom:28px}
 .dt h1 span{display:block;font-size:.52em;line-height:1.25;margin-top:8px;font-weight:500}
 .ab{max-width:74ch;margin-top:26px}.ab p+p{margin-top:10px}.ab h2,.qa h2{font-size:24px;margin-bottom:8px}
 .qa{max-width:74ch;margin-top:32px}.qa h3{font-size:18px;margin:14px 0 2px}
+@media(max-width:900px){#hu:not([hidden]),.hero .row:has(#hu:not([hidden])) .b{padding-inline:9px;font-size:14px}.hero .row:has(#hu:not([hidden])){gap:6px}}
