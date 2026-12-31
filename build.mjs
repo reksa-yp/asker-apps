@@ -18,6 +18,7 @@ const org={'@type':'Organization','@id':SITUS+'#asker',name:'ASKER',url:SITUS,lo
 
 function halaman({jalur,judul,deskripsi,isi,app,gambar='og.jpg',data,kelas='',indeks=true,home=false,pra=''}){
  const url=SITUS+jalur,dasar='../'.repeat(jalur.split('/').length-1);
+ /* tautan ke luar situs (unduhan, demo, WhatsApp) dibuka di tab baru */
  const html=`<!DOCTYPE html>
 <html lang="id"${app?` style="${R.warna(app)}"`:''}>
 <head>
@@ -54,7 +55,7 @@ ${isi}
 <script src="assets/render.js" defer></script><script src="assets/site.js" defer></script>
 </body>
 </html>
-`;
+`.replace(/<a (?=[^>]*href="https:)(?![^>]*target=)/g,'<a target="_blank" rel="noopener" ');
  const file=jalur+'index.html',sama=existsSync(file)&&baca(file,'utf8')===html;
  mkdirSync(dirname(file),{recursive:true});if(!sama)tulis(file,html);
  if(indeks)peta.push([url,sama&&lama[url]||hariIni]);
