@@ -76,7 +76,7 @@ const JK={ketentuan:n=>`Syarat dan ketentuan ${n}: aturan pemakaian, biaya, dan 
 for(const a of A){const S=a.seo,url=SITUS+a.id+'/',os=[a.jalan.Android&&'Android',a.jalan.Windows&&'Windows',a.jalan.Browser&&'Web'].filter(Boolean).join(', ');
  const gambar=existsSync(`og/${a.id}.jpg`)?`og/${a.id}.jpg`:'og.jpg',data=[org,remah([a.nama,a.id+'/'])];
  if(os)data.push({'@type':'SoftwareApplication','@id':url+'#aplikasi',name:a.nama,url,description:S.deskripsi,applicationCategory:S.kategori,operatingSystem:os,inLanguage:'id',image:SITUS+gambar,
-  screenshot:[...a.layar,...a.hp].map(x=>SITUS+x),featureList:a.fitur.map(x=>x[0]),...(a.tombol[0]?.[0].startsWith('Unduh')?{downloadUrl:a.tombol[0][1]}:{}),publisher:{'@id':SITUS+'#asker'},...(S.harga===null?{}:{offers:{'@type':'Offer',price:S.harga,priceCurrency:'IDR'}})});
+  screenshot:[...a.layar,...a.hp].map(x=>SITUS+x),featureList:a.fitur.map(x=>x[0]),...(u=>u?{downloadUrl:u[1]}:{})(a.tombol.find(t=>t[0].startsWith('Unduh'))),publisher:{'@id':SITUS+'#asker'},...(S.harga===null?{}:{offers:{'@type':'Offer',price:S.harga,priceCurrency:'IDR'}})});
  if(S.tanya.length)data.push({'@type':'FAQPage',mainEntity:S.tanya.map(([q,t])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:t}}))});
  halaman({jalur:a.id+'/',app:a,judul:S.judul,deskripsi:S.deskripsi,isi:R.detail(A,a),gambar,data})}
 for(const a of[...A,R.situs])for(const k of Object.keys(R.JD))

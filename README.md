@@ -28,6 +28,6 @@ Jangan mengubah `index.html`, `sitemap.xml`, atau isi folder tiap aplikasi secar
 4. Isi `latar` dengan salah satu nama di `bg/`, misalnya `pos` atau `job`.
 5. Jalankan `node build.mjs`.
 
-`"demo": 1` menampilkan tombol **Minta demo** ke WhatsApp. Jangan menulis alamat demo di repo ini, karena isinya bisa dibaca semua orang.
+`"demo": 1` menampilkan tombol **Minta demo** ke WhatsApp. Jangan menulis alamat demo aplikasi tersebut di repo ini, karena isinya bisa dibaca semua orang. IT Asset Management dikecualikan: demo dan unduhannya memang terbuka.
 
 © 2026 ASKER. All rights reserved.
