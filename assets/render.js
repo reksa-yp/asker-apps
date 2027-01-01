@@ -29,17 +29,20 @@ const daftarDok=A=>A.map(a=>`<article><h3><img src="${esc(a.ikon)}" width="34" h
 const dokumen=(A,LG,a,k)=>`<section class="w lgw"><a class="back" href="${a.id==='asker'?'./#dokumen':esc(a.id)+'/'}">${a.id==='asker'?'Kembali ke daftar dokumen':'Kembali ke '+esc(a.nama)}</a>
 <div class="lgg"><aside><label for="pa">Aplikasi</label><select id="pa" data-k="${k}">${[...A,situs].map(x=>`<option value="${esc(x.id)}"${x.id===a.id?' selected':''}>${esc(x.nama)}</option>`).join('')}</select>
 <nav aria-label="Jenis dokumen">${Object.keys(JD).map(x=>`<a href="${esc(a.id)}/${x}/"${x===k?' aria-current="page"':''}>${JD[x]}</a>`).join('')}</nav></aside>
-<article><h1>${JD[k]} ${esc(a.nama)}</h1><p class="tg">Diperbarui 31 Desember 2026</p>${LG[a.id][k].map(x=>`<h2>${esc(x[0])}</h2><p>${esc(x[1])}</p>`).join('')}
+<article><h1>${JD[k]} ${esc(a.nama)}</h1><p class="tg">Diperbarui ${['pinagym','pinait'].includes(a.id)&&k==='ketentuan'?'1 Januari 2027':'31 Desember 2026'}</p>${LG[a.id][k].map(x=>`<h2>${esc(x[0])}</h2><p>${esc(x[1])}</p>`).join('')}
 ${k==='keamanan'?'<h2>Melaporkan celah keamanan</h2><p>Jika Anda menemukan celah, beri tahu ASKER lewat kontak di bawah sebelum menyebarkannya. Sertakan langkah untuk mengulangnya.</p>':'<h2>Perubahan</h2><p>Jika isinya berubah, versi terbaru dipasang di halaman ini dengan tanggal yang baru.</p>'}
 <h2>Kontak</h2><p>WhatsApp <a href="${esc(wa('Halo ASKER, saya mau bertanya soal '+JD[k].toLowerCase()+' '+a.nama+'.'))}">0851-7696-8472</a></p></article></div></section>`;
 
 /* halaman aplikasi */
+const paket=a=>{const P=a.paket;return P?`<div class="pk" id="paket"><h2>${esc(P.judul)}</h2>${P.pengantar?`<p class="nt">${esc(P.pengantar)}</p>`:''}<div class="pg">${P.daftar.map(p=>`<article${p.saran?' class="on"':''}><h3>${esc(p.nama)}${p.saran?'<span>Disarankan</span>':''}</h3><b>${esc(p.harga)}</b><ul>${p.isi.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><a class="b ${p.saran?'b1':'bk'}" href="${esc(wa(`Halo ASKER, saya tertarik dengan ${a.nama} paket ${p.nama}. Boleh minta info lebih lanjut?`))}">Tanya paket ${esc(p.nama)}</a></article>`).join('')}</div>
+<h3>Tambahan (opsional)</h3><dl>${P.tambahan.map(x=>`<div><dt>${esc(x[0])}</dt><dd>${esc(x[1])}</dd></div>`).join('')}</dl>${P.catatan.map(x=>`<p class="nt">${esc(x)}</p>`).join('')}${P.tautan?`<p class="nt"><a href="${esc(P.tautan[1])}">${esc(P.tautan[0])}</a></p>`:''}</div>
+`:''};
 const detail=(A,a)=>{const b=aksi(a),S=a.seo;
  const imgs=[...a.layar.map((s,i)=>[s,`Tampilan ${a.nama} di komputer${i?' '+(i+1):''}`]),...a.hp.map((s,i)=>[s,`Tampilan ${a.nama} di HP${i?' '+(i+1):''}`])].map(([s,t])=>`<img src="${esc(s)}" alt="${esc(t)}">`).join('');
  return `<section class="field dt px">${plate(a.latar)}<div class="w"><a class="back" href="./#aplikasi">Kembali ke semua aplikasi</a><div class="g"><div><img class="ic" src="${esc(a.ikon)}" width="52" height="52" alt="Logo ${esc(a.nama)}"><h1>${esc(a.nama)}<span>${esc(S.kunci)}</span></h1><p class="q">${esc(a.isi)}</p><div class="row">${b.map((t,i)=>`<a class="b ${i?'b2':'b1'}" href="${esc(t[1])}">${esc(t[0])}</a>`).join('')}<a class="b ${b.length?'b2':'b1'}" href="${esc(wa(`Halo ASKER, saya tertarik dengan ${a.nama}. Boleh minta info lebih lanjut?`))}">Tanya lewat WhatsApp</a></div></div>${imgs?`<div class="shots" tabindex="0" role="group" aria-label="Tangkapan layar ${esc(a.nama)}">${imgs}</div>`:''}</div></div></section>
 <section class="w sec" style="padding-top:20px"><div class="price"><b>${esc(a.harga)}</b><span>${esc(a.hargaKet)}</span></div>
 <div class="fx">${a.fitur.map(x=>`<div><h2>${esc(x[0])}</h2><p>${esc(x[1])}</p></div>`).join('')}</div>
-<div class="ab"><h2>Tentang ${esc(a.nama)}</h2>${S.tentang.map(p=>`<p>${esc(p)}</p>`).join('')}</div>
+${paket(a)}<div class="ab"><h2>Tentang ${esc(a.nama)}</h2>${S.tentang.map(p=>`<p>${esc(p)}</p>`).join('')}</div>
 ${S.tanya.length?`<div class="qa"><h2>Pertanyaan tentang ${esc(a.nama)}</h2>${S.tanya.map(x=>`<h3>${esc(x[0])}</h3><p>${esc(x[1])}</p>`).join('')}</div>`:''}
 <h2 style="margin-top:36px;font-size:24px">Dokumen ${esc(a.nama)}</h2>${lk(a)}
 <h2 style="margin-top:28px;font-size:24px">Aplikasi lain</h2><div class="next">${A.filter(x=>x!==a).map(x=>`<a href="${esc(x.id)}/"><img src="${esc(x.ikon)}" width="32" height="32" loading="lazy" alt="">${esc(x.nama)}</a>`).join('')}</div></section>`};

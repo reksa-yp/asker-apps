@@ -123,7 +123,7 @@
    ],
    [
     "Biaya dan dukungan",
-    "Harga, jumlah revisi, masa dukungan, dan biaya perubahan berikutnya disepakati lewat pesan tertulis sebelum pembayaran."
+    "Isi paket, harga, dan masa garansi mengikuti halaman PinaGym saat Anda memesan, kecuali disepakati lain lewat pesan tertulis sebelum pembayaran. Garansi mencakup perbaikan error aplikasi, bukan fitur baru atau kerusakan perangkat."
    ],
    [
     "Data member",
@@ -132,7 +132,7 @@
    [
     "Pesan WhatsApp",
     "Pesan dikirim dari WhatsApp di perangkat gym setelah petugas menekan kirim. Pemakaiannya mengikuti aturan WhatsApp."
-   ]
+   ], ["Penyimpanan data", "Data tersimpan di perangkat gym. Jika backup online diaktifkan, salinannya juga disimpan di server penyedia database."], ["Batas penyimpanan online", "Jumlah transaksi tidak dibatasi, tetapi ruang penyimpanan online ada batasnya. Untuk gym dengan sekitar 30 transaksi per hari, paket gratis diperkirakan cukup 3 sampai 4 tahun. Angka ini perkiraan, bukan jaminan, dan bisa lebih cepat untuk gym yang lebih ramai."], ["Jika ruang online penuh", "Kasir dan check-in tetap bisa dipakai, tetapi sinkron dan backup online berhenti sampai ruangnya dirapikan atau paketnya di-upgrade. Biaya upgrade tidak termasuk harga PinaGym. Tarif dan batasnya mengikuti penyedia database dan bisa berubah."], ["Backup otomatis", "Backup hanya berjalan saat aplikasi terbuka dan terhubung ke internet. Jangan menghapus data aplikasi atau meng-uninstall selama masih ada data yang menunggu dikirim, karena data itu bisa hilang."]
   ],
   "privasi": [
    [
@@ -231,7 +231,7 @@
    ],
    [
     "Jasa pemasangan",
-    "Pemasangan dan penyesuaian oleh ASKER adalah layanan terpisah. Cakupan dan biayanya disepakati lebih dulu."
+    "Pemasangan dan penyesuaian oleh ASKER adalah layanan terpisah. Isi paket dan harganya mengikuti halaman PinaIT saat Anda memesan, kecuali disepakati lain lewat pesan tertulis. Satu paket untuk satu kali instalasi di satu perusahaan."
    ],
    [
     "Pemantauan jaringan",
