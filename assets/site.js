@@ -40,10 +40,10 @@ const cariApk=()=>{if(apk)return pasangApk();fetch('https://api.github.com/repos
 if(document.querySelector('a[href*="/PinaWash-"]'))cariApk();
 
 /* tautan lama seperti #pinapos atau #pinapos-privasi */
-const lawas=()=>{const m=location.hash.replace('#cuciaja','#pinawash').match(/^#(pinapos|pinagym|pinawash|it-asset|pinaundangan|bellin|lantunin|al-quran|asker)(?:-(ketentuan|privasi|keamanan))?$/);if(m&&(m[2]||m[1]!=='asker'))location.replace(m[1]+'/'+(m[2]?m[2]+'/':''))};
+const lawas=()=>{const m=location.hash.replace('#cuciaja','#pinawash').replace('#it-asset','#pinait').match(/^#(pinapos|pinagym|pinawash|pinait|pinaundangan|bellin|lantunin|al-quran|asker)(?:-(ketentuan|privasi|keamanan))?$/);if(m&&(m[2]||m[1]!=='asker'))location.replace(m[1]+'/'+(m[2]?m[2]+'/':''))};
 if(H){lawas();addEventListener('hashchange',lawas);
 
-function pick(a,arah=1){if(a===cur)return;cur=a;for(const[k,v]of[['c',a.warna],['t',a.tinta],['a',a.aksen],['d',a.diaksen]])document.documentElement.style.setProperty('--'+k,v);
+function pick(a,arah=1){if(a===cur)return;cur=a;for(const[k,v]of[['c',a.warna],['t',a.tinta],['a',a.aksen],['d',a.diaksen],['l',R.terang(a.tinta)?a.warna:a.tinta]])document.documentElement.style.setProperty('--'+k,v);
  const old=H.querySelectorAll('.pl');old[old.length-1].insertAdjacentHTML('afterend',R.plate(a.latar,'new'));setTimeout(()=>old.forEach(o=>o.remove()),650);move();
  const st=$('stage'),lama=st.querySelector('.sl:not(.out)'),mundur=arah<0?' rev':'',n=document.createElement('div');
  n.className='sl'+(a.layar.length?'':' two')+' in'+mundur;n.innerHTML=R.slide(a);

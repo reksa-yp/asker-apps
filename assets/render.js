@@ -2,7 +2,9 @@
 globalThis.R = (() => {
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const wa=t=>'https://wa.me/6285176968472?text='+encodeURIComponent(t);
-const warna=a=>`--c:${esc(a.warna)};--t:${esc(a.tinta)};--a:${esc(a.aksen)};--d:${esc(a.diaksen)}`;
+/* warna garis logo: latar tema kalau tulisannya terang, warna tulisan kalau tulisannya gelap */
+const terang=h=>{const n=parseInt(h.slice(1),16);return(n>>16)*.3+(n>>8&255)*.59+(n&255)*.11>140};
+const warna=a=>`--c:${esc(a.warna)};--t:${esc(a.tinta)};--l:${esc(terang(a.tinta)?a.warna:a.tinta)};--a:${esc(a.aksen)};--d:${esc(a.diaksen)}`;
 const vars=a=>`--d1:url(bg/${esc(a.latar)}-d1.webp);${warna(a)}`;
 const lv=n=>['d1','d2','m1','m2'].map(k=>`--${k}:url(bg/${esc(n)}-${k}.webp)`).join(';');
 const plate=(n,c='')=>`<div class="pl ${c}" style="${lv(n)}" aria-hidden="true"><i class="a"></i><i class="z"></i></div>`;
@@ -42,5 +44,5 @@ ${S.tanya.length?`<div class="qa"><h2>Pertanyaan tentang ${esc(a.nama)}</h2>${S.
 <h2 style="margin-top:36px;font-size:24px">Dokumen ${esc(a.nama)}</h2>${lk(a)}
 <h2 style="margin-top:28px;font-size:24px">Aplikasi lain</h2><div class="next">${A.filter(x=>x!==a).map(x=>`<a href="${esc(x.id)}/"><img src="${esc(x.ikon)}" width="32" height="32" loading="lazy" alt="">${esc(x.nama)}</a>`).join('')}</div></section>`};
 
-return {esc,wa,warna,vars,plate,minta,aksi,punyaLayar,slide,dock,tiles,perangkat,JD,situs,lk,daftarDok,dokumen,detail};
+return {esc,wa,warna,terang,vars,plate,minta,aksi,punyaLayar,slide,dock,tiles,perangkat,JD,situs,lk,daftarDok,dokumen,detail};
 })();
