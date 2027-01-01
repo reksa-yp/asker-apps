@@ -390,8 +390,8 @@
     "Versi baru hanya dipasang setelah Anda menyetujuinya, dan filenya diperiksa dulu sebelum dipasang."
    ],
    [
-    "Versi Windows 7 dan 8",
-    "Versi ini memakai Electron 22, mesin terakhir yang mendukung Windows 7. Mesin itu tidak lagi mendapat perbaikan keamanan, jadi buka PDF dari sumber tepercaya saja. Pakai Windows 10 atau 11 bila memungkinkan."
+    "Versi 32-bit dan Windows 7 / 8",
+    "Versi ini memakai Electron 22, mesin terakhir yang mendukung Windows 7. Mesin itu tidak lagi mendapat perbaikan keamanan, jadi buka PDF dari sumber tepercaya saja. Pakai Windows 10 atau 11 64-bit bila memungkinkan."
    ],
    [
     "Yang perlu Anda lakukan",
