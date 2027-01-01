@@ -390,8 +390,12 @@
     "Versi baru hanya dipasang setelah Anda menyetujuinya, dan filenya diperiksa dulu sebelum dipasang."
    ],
    [
+    "Versi Windows 7 dan 8",
+    "Versi ini memakai Electron 22, mesin terakhir yang mendukung Windows 7. Mesin itu tidak lagi mendapat perbaikan keamanan, jadi buka PDF dari sumber tepercaya saja. Pakai Windows 10 atau 11 bila memungkinkan."
+   ],
+   [
     "Yang perlu Anda lakukan",
-    "Tutup bagian rahasia dengan hati-hati dan periksa hasilnya sebelum dibagikan. Kotak penutup menutupi tampilan, tetapi teks di bawahnya mungkin masih bisa diambil."
+    "Periksa hasilnya sebelum membagikan dokumen yang bagian rahasianya ditutup. Kotak penutup menghapus teks di bawahnya, tetapi tidak menghapus gambar."
    ]
   ]
  },

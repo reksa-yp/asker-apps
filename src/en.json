@@ -481,5 +481,11 @@
  "Pasang PinaPDF hanya dari link di situs ini atau dari halaman rilis resminya di GitHub. Installernya belum memakai sertifikat penerbit, jadi Windows dapat menampilkan peringatan.": "Install PinaPDF only from the link on this website or from its official release page on GitHub. The installer does not have a publisher certificate yet, so Windows may show a warning.",
  "Pembaruan": "Updates",
  "Versi baru hanya dipasang setelah Anda menyetujuinya, dan filenya diperiksa dulu sebelum dipasang.": "New versions are only installed after you agree, and the file is checked before installation.",
- "Tutup bagian rahasia dengan hati-hati dan periksa hasilnya sebelum dibagikan. Kotak penutup menutupi tampilan, tetapi teks di bawahnya mungkin masih bisa diambil.": "Be careful when covering confidential parts, and check the result before sharing it. A cover box hides the view, but the text underneath may still be extractable."
+ "Tutup bagian rahasia dengan hati-hati dan periksa hasilnya sebelum dibagikan. Kotak penutup menutupi tampilan, tetapi teks di bawahnya mungkin masih bisa diambil.": "Be careful when covering confidential parts, and check the result before sharing it. A cover box hides the view, but the text underneath may still be extractable.",
+ "Untuk Windows 7, 8, 10, dan 11. Dukungan sukarela lewat Saweria.": "For Windows 7, 8, 10, and 11. Voluntary support through Saweria.",
+ "Windows apa yang didukung?": "Which Windows versions are supported?",
+ "Windows 10 dan 11 (64-bit), serta Windows 7 dan 8 (32-bit dan 64-bit). Pilih versinya saat menekan tombol unduh. Fiturnya sama.": "Windows 10 and 11 (64-bit), plus Windows 7 and 8 (32-bit and 64-bit). Choose the version when you press the download button. The features are the same.",
+ "Periksa hasilnya sebelum membagikan dokumen yang bagian rahasianya ditutup. Kotak penutup menghapus teks di bawahnya, tetapi tidak menghapus gambar.": "Check the result before sharing a document with confidential parts covered. A cover box removes the text below it, but not images.",
+ "Versi Windows 7 dan 8": "Windows 7 and 8 version",
+ "Versi ini memakai Electron 22, mesin terakhir yang mendukung Windows 7. Mesin itu tidak lagi mendapat perbaikan keamanan, jadi buka PDF dari sumber tepercaya saja. Pakai Windows 10 atau 11 bila memungkinkan.": "This version uses Electron 22, the last engine that supports Windows 7. That engine no longer gets security fixes, so only open PDFs you trust. Use Windows 10 or 11 if you can."
 }

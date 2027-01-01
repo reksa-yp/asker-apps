@@ -39,11 +39,18 @@ const cariApk=()=>{if(apk)return pasangApk();fetch('https://api.github.com/repos
  if(f&&f.browser_download_url.startsWith('https://github.com/reksa-yp/')){apk=f.browser_download_url;store.set('asker.apk.pinawash',apk);pasangApk()}}).catch(()=>{})};
 if(document.querySelector('a[href*="/PinaWash-"]'))cariApk();
 
-/* tombol unduh PinaPDF diarahkan ke installer terbaru; kalau gagal, tetap memakai tautan di apps.json */
-let pdf=store.get('asker.exe.pinapdf');
-const pasangPdf=()=>{if(!pdf)return;document.querySelectorAll('a[href*="/PinaPDF-Setup-"]').forEach(x=>x.href=pdf);if(H){const c=A.find(a=>a.id==='pinapdf');if(c)c.tombol[0][1]=pdf}};
-if(document.querySelector('a[href*="/PinaPDF-Setup-"]')||H){if(pdf)pasangPdf();else fetch('https://api.github.com/repos/reksa-yp/PinaPDF/releases/latest').then(r=>r.ok?r.json():{assets:[]}).then(d=>{
- const f=d.assets.find(x=>/^PinaPDF-Setup-[\d.]+\.exe$/.test(x.name));if(f&&f.browser_download_url.startsWith('https://github.com/reksa-yp/PinaPDF/')){pdf=f.browser_download_url;store.set('asker.exe.pinapdf',pdf);pasangPdf()}}).catch(()=>{})}
+/* unduhan PinaPDF: pengunjung memilih versi Windows, dan tautannya diarahkan ke installer terbaru di GitHub Releases */
+const PDF='a[href*="/PinaPDF-Setup-"]:not(.unw a)';let pdf=store.get('asker.exe.pinapdf2'),cariPdf=null;
+const pasangPdf=()=>{if(!pdf)return;document.querySelectorAll(PDF).forEach(x=>x.href=pdf.baru);if(H){const c=A.find(a=>a.id==='pinapdf');if(c)c.tombol[0][1]=pdf.baru}};
+const rilisPdf=()=>cariPdf??=pdf?.lama?Promise.resolve():fetch('https://api.github.com/repos/reksa-yp/PinaPDF/releases/latest').then(r=>r.ok?r.json():{assets:[]}).then(d=>{
+ const ambil=p=>{const u=d.assets.find(x=>p.test(x.name))?.browser_download_url;return u?.startsWith('https://github.com/reksa-yp/PinaPDF/')?u:null},baru=ambil(/^PinaPDF-Setup-[\d.]+\.exe$/),lama=ambil(/^PinaPDF-Setup-Win7-[\d.]+\.exe$/);
+ if(baru){pdf={baru,lama};if(lama)store.set('asker.exe.pinapdf2',pdf);pasangPdf()}}).catch(()=>{}).finally(()=>{if(!pdf?.lama)cariPdf=null});
+if(document.querySelector(PDF)||H){pasangPdf();rilisPdf()}
+document.addEventListener('click',e=>{const a=e.target.closest(PDF);if(!a||e.ctrlKey||e.metaKey||e.shiftKey||!window.HTMLDialogElement)return;e.preventDefault();
+ const nt=+(/Windows NT (\d+\.\d+)/.exec(navigator.userAgent)||[])[1]||0,d=document.createElement('dialog');d.className='unw';d.setAttribute('aria-labelledby','unj');
+ const opsi=(u,n,k,cocok)=>`<a${u?` href="${esc(u)}"`:' aria-disabled="true"'}><b>${n}</b>${cocok?`<i>${t('Cocok untuk PC ini')}</i>`:''}<span>${u?k:t('Sedang disiapkan. Coba lagi beberapa menit lagi.')}</span></a>`;
+ const gambar=()=>{d.innerHTML=`<h2 id="unj">${t('Windows apa yang dipakai?')}</h2>${opsi(pdf?.baru||a.href,'Windows 10 / 11',t('64-bit. Pilihan untuk kebanyakan PC.'),nt>=10)}${opsi(pdf?.lama,'Windows 7 / 8',t('32-bit dan 64-bit. Mesinnya tidak lagi mendapat perbaikan keamanan, jadi buka PDF dari sumber tepercaya saja.'),nt>=6&&nt<10)}<p>${t('Belum tahu? Tekan tombol Windows + R, ketik winver, lalu Enter.')}</p><button class="b bk" type="button">${t('Tutup')}</button>`};
+ gambar();d.onclick=x=>{const l=x.target.closest('a[href]');if(x.target===d||x.target.closest('button')||l)setTimeout(()=>d.close())};d.onclose=()=>{d.remove();a.focus()};document.body.append(d);d.showModal();if(!pdf?.lama)rilisPdf().then(()=>{if(d.open&&pdf?.lama){gambar();d.querySelector('a').focus()}})});
 
 /* tautan lama seperti #pinapos atau #pinapos-privasi */
 const lawas=()=>{const m=location.hash.replace('#cuciaja','#pinawash').replace('#it-asset','#pinait').match(/^#(pinapos|pinagym|pinawash|pinait|pinaundangan|pinapdf|bellin|lantunin|al-quran|asker)(?:-(ketentuan|privasi|keamanan))?$/);if(m&&(m[2]||m[1]!=='asker'))location.replace(h(m[1])+'/'+(m[2]?m[2]+'/':''))};
