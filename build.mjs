@@ -7,7 +7,7 @@ import './assets/render.js';
 const SITUS='https://asker.hdt-bersama.web.id/';
 const {R}=globalThis,{esc}=R;
 const A=JSON.parse(baca('apps.json','utf8')),LG=JSON.parse(baca('legal.json','utf8'));
-const css=baca('src/site.css','utf8'),home=baca('src/home.html','utf8');
+const css=baca('src/site.css','utf8'),home=baca('src/home.html','utf8'),logo=JSON.parse(baca('src/logo.json','utf8'));
 const hariIni=new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Jakarta'});
 const lama=existsSync('sitemap.xml')?Object.fromEntries([...baca('sitemap.xml','utf8').matchAll(/<loc>(.*?)<\/loc><lastmod>(.*?)<\/lastmod>/g)].map(m=>[m[1],m[2]])):{};
 const peta=[];
@@ -41,14 +41,14 @@ ${css}</style>
 </head>
 <body class="${kelas}">
 <header class="field" id="top"><div class="w"><nav class="top" aria-label="Utama">
-<a class="n" href="./">ASKER</a>
+<a class="n" href="./" aria-label="ASKER, ke beranda">${logo.tanda}${logo.nama}</a>
 <button id="mb" aria-label="Menu" aria-expanded="false" aria-controls="links"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 <div class="links" id="links"><a href="./" data-s="hero">Beranda</a><a href="./#aplikasi" data-s="aplikasi">Aplikasi</a><a href="./#jasa" data-s="jasa">Jasa</a><a href="./#faq" data-s="faq">Tanya jawab</a><a href="${esc(R.wa('Halo ASKER, saya mau bertanya soal aplikasi.'))}">WhatsApp</a></div>
 </nav></div></header>
 <main id="${home?'home':'view'}">
 ${isi}
 </main>
-<footer><div class="w"><div class="g"><div><strong>ASKER</strong><p>WhatsApp 0851-7696-8472</p></div>
+<footer><div class="w"><div class="g"><div><div class="lf">${logo.tanda}${logo.slogan}</div><p>WhatsApp 0851-7696-8472</p></div>
 <div class="l"><a href="./#aplikasi">Semua aplikasi</a><a href="./#jasa">Jasa pembuatan aplikasi</a></div>
 <div class="l"><a href="asker/ketentuan/">Ketentuan</a><a href="asker/privasi/">Privasi</a><a href="asker/keamanan/">Keamanan</a></div></div>
 <p class="c">© 2026 ASKER. Isi layar aplikasi memakai data contoh.</p></div></footer>
@@ -84,9 +84,10 @@ for(const a of[...A,R.situs])for(const k of Object.keys(R.JD))
  halaman({jalur:`${a.id}/${k}/`,app:a.warna?a:p,kelas:'solid',judul:`${JT[k]} ${a.nama}${a===R.situs?'':' | ASKER'}`,deskripsi:JK[k](a.nama),isi:R.dokumen(A,LG,a,k),indeks:a.id!=='al-quran',
   data:[org,remah(...(a===R.situs?[]:[[a.nama,a.id+'/']]),[JT[k],`${a.id}/${k}/`])]});
 
-/* alamat lama CuciAja dialihkan ke PinaWash */
-for(const k of ['',...Object.keys(R.JD).map(x=>x+'/')]){const u=SITUS+'pinawash/'+k,f='cuciaja/'+k+'index.html';mkdirSync(dirname(f),{recursive:true});
- tulis(f,`<!DOCTYPE html>\n<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CuciAja sekarang bernama PinaWash</title><link rel="canonical" href="${u}"><meta http-equiv="refresh" content="0; url=${'../'.repeat(k?2:1)}pinawash/${k}"></head><body><p>CuciAja sekarang bernama PinaWash. <a href="${'../'.repeat(k?2:1)}pinawash/${k}">Buka halaman yang baru</a>.</p></body></html>\n`)}
+/* alamat lama dialihkan ke nama yang baru */
+for(const [dari,ke,n,nb] of [['cuciaja','pinawash','CuciAja','PinaWash'],['it-asset','pinait','IT Asset Management','PinaIT']])
+ for(const k of ['',...Object.keys(R.JD).map(x=>x+'/')]){const u=SITUS+ke+'/'+k,f=`${dari}/${k}index.html`,t=`${'../'.repeat(k?2:1)}${ke}/${k}`;mkdirSync(dirname(f),{recursive:true});
+ tulis(f,`<!DOCTYPE html>\n<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${n} sekarang bernama ${nb}</title><link rel="canonical" href="${u}"><meta http-equiv="refresh" content="0; url=${t}"></head><body><p>${n} sekarang bernama ${nb}. <a href="${t}">Buka halaman yang baru</a>.</p></body></html>\n`)}
 
 tulis('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${peta.map(([u,t])=>`<url><loc>${u}</loc><lastmod>${t}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 tulis('robots.txt',`User-agent: *\nAllow: /\nDisallow: /src/\n\nSitemap: ${SITUS}sitemap.xml\n`);
