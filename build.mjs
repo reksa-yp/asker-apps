@@ -74,7 +74,7 @@ const remah=(...x)=>({'@type':'BreadcrumbList',itemListElement:[['ASKER',''],...
 const p=A[0],isiBeranda={plate:R.plate(p.latar),stage:`<div class="sl">${R.slide(p)}</div>`,hb:esc(R.aksi(p)[0][1]),md:esc(R.minta(p)[1]),dock:R.dock(A),cat:R.tiles(A),dv:R.perangkat(A),dl:R.daftarDok(A)};
 const isi=baca(L('src/home.html','src/home.en.html'),'utf8').replace(/\{\{(\w+)(?::(\w+))?\}\}/g,(m,k,n)=>n?R.plate(n):isiBeranda[k]);
 halaman({jalur:'',home:true,app:p,judul:L('ASKER: aplikasi kasir, gym, laundry, dan inventaris IT','ASKER: apps for shops, gyms, laundries, and IT inventory'),
- deskripsi:L('Aplikasi kasir UMKM, manajemen gym, laundry, inventaris IT, bel otomatis, dan undangan digital buatan ASKER. Minta demo lewat WhatsApp.','Apps by ASKER for point of sale, gym management, laundries, IT inventory, automatic bells, and digital invitations. Request a demo on WhatsApp.'),isi,
+ deskripsi:L('Aplikasi kasir UMKM, manajemen gym, laundry, inventaris IT, PDF, bel otomatis, dan undangan digital buatan ASKER. Minta demo lewat WhatsApp.','Apps by ASKER for point of sale, gym management, laundries, IT inventory, PDFs, automatic bells, and digital invitations. Request a demo on WhatsApp.'),isi,
  pra:`<link rel="preload" as="image" href="${esc(p.layar[0])}" fetchpriority="high"><link rel="preload" as="image" href="bg/${p.latar}-d1.webp" media="(min-width:641px)"><link rel="preload" as="image" href="bg/${p.latar}-m1.webp" media="(max-width:640px)">\n`,
  data:[org,{'@type':'WebSite','@id':SITUS+h('')+'#situs',url:SITUS+h(''),name:'ASKER',inLanguage:bhs,publisher:{'@id':SITUS+'#asker'}},
   {'@type':'ItemList',name:L('Aplikasi buatan ASKER','Apps by ASKER'),itemListElement:A.map((a,i)=>({'@type':'ListItem',position:i+1,name:a.nama,url:SITUS+h(a.id+'/')}))}]});

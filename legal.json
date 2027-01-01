@@ -327,6 +327,74 @@
    ]
   ]
  },
+ "pinapdf": {
+  "ketentuan": [
+   [
+    "Penggunaan",
+    "PinaPDF gratis untuk pribadi, kantor, dan sekolah. Donasi lewat Saweria bersifat sukarela dan tidak membuka fitur tambahan."
+   ],
+   [
+    "Dokumen Anda",
+    "Pastikan Anda berhak mengubah, menggabungkan, atau membagikan dokumen yang dibuka."
+   ],
+   [
+    "Tanda tangan",
+    "Tanda tangan di PinaPDF berupa gambar, bukan tanda tangan elektronik bersertifikat."
+   ],
+   [
+    "Simpan salinan",
+    "Kompresi menurunkan kualitas gambar dan tidak bisa dibatalkan setelah file asli diganti. Simpan salinan dokumen penting sebelum mengubahnya."
+   ],
+   [
+    "Tanpa jaminan",
+    "Periksa hasilnya sebelum dikirim atau dicetak, terutama setelah mengubah teks atau mengenali teks hasil scan."
+   ]
+  ],
+  "privasi": [
+   [
+    "File Anda",
+    "Dokumen dibuka dan diolah di komputer Anda. ASKER tidak menerima isi, nama, atau salinannya."
+   ],
+   [
+    "Data di komputer",
+    "Pengaturan, daftar file terakhir, catatan, dan gambar tanda tangan yang Anda simpan berada di komputer Anda."
+   ],
+   [
+    "Pemeriksaan versi baru",
+    "PinaPDF menghubungi GitHub untuk memeriksa versi baru. GitHub dapat mencatat alamat IP komputer."
+   ],
+   [
+    "Donasi",
+    "PinaPDF mengirim kode acak komputer Anda ke server ASKER di Cloudflare untuk mengecek apakah donasinya sudah masuk. Server menyimpan kode, waktu, dan nominal. Untuk donasi tanpa kode, nama dan pesannya juga disimpan, paling lama sekitar 90 hari. ASKER menerima pemberitahuan donasi lewat Telegram."
+   ],
+   [
+    "Kotak saran",
+    "Kalau Anda mengirim saran, yang terkirim adalah isi pesan, kontak bila diisi, serta versi dan bahasa aplikasi. Pesan disimpan di server ASKER dan diteruskan ke Telegram ASKER. Alamat IP tidak disimpan, hanya kode acak harian untuk mencegah spam."
+   ],
+   [
+    "Menghapus data",
+    "Copot PinaPDF dari Windows, lalu hapus folder PinaPDF di %APPDATA%. Untuk menghapus saran yang sudah dikirim, hubungi ASKER."
+   ]
+  ],
+  "keamanan": [
+   [
+    "Diolah di komputer sendiri",
+    "Semua fitur PDF, termasuk pengenalan teks hasil scan, berjalan tanpa mengirim dokumen ke server."
+   ],
+   [
+    "Unduhan resmi",
+    "Pasang PinaPDF hanya dari link di situs ini atau dari halaman rilis resminya di GitHub. Installernya belum memakai sertifikat penerbit, jadi Windows dapat menampilkan peringatan."
+   ],
+   [
+    "Pembaruan",
+    "Versi baru hanya dipasang setelah Anda menyetujuinya, dan filenya diperiksa dulu sebelum dipasang."
+   ],
+   [
+    "Yang perlu Anda lakukan",
+    "Tutup bagian rahasia dengan hati-hati dan periksa hasilnya sebelum dibagikan. Kotak penutup menutupi tampilan, tetapi teks di bawahnya mungkin masih bisa diambil."
+   ]
+  ]
+ },
  "bellin": {
   "ketentuan": [
    [

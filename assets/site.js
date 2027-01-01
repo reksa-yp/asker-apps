@@ -39,8 +39,14 @@ const cariApk=()=>{if(apk)return pasangApk();fetch('https://api.github.com/repos
  if(f&&f.browser_download_url.startsWith('https://github.com/reksa-yp/')){apk=f.browser_download_url;store.set('asker.apk.pinawash',apk);pasangApk()}}).catch(()=>{})};
 if(document.querySelector('a[href*="/PinaWash-"]'))cariApk();
 
+/* tombol unduh PinaPDF diarahkan ke installer terbaru; kalau gagal, tetap memakai tautan di apps.json */
+let pdf=store.get('asker.exe.pinapdf');
+const pasangPdf=()=>{if(!pdf)return;document.querySelectorAll('a[href*="/PinaPDF-Setup-"]').forEach(x=>x.href=pdf);if(H){const c=A.find(a=>a.id==='pinapdf');if(c)c.tombol[0][1]=pdf}};
+if(document.querySelector('a[href*="/PinaPDF-Setup-"]')||H){if(pdf)pasangPdf();else fetch('https://api.github.com/repos/reksa-yp/PinaPDF/releases/latest').then(r=>r.ok?r.json():{assets:[]}).then(d=>{
+ const f=d.assets.find(x=>/^PinaPDF-Setup-[\d.]+\.exe$/.test(x.name));if(f&&f.browser_download_url.startsWith('https://github.com/reksa-yp/PinaPDF/')){pdf=f.browser_download_url;store.set('asker.exe.pinapdf',pdf);pasangPdf()}}).catch(()=>{})}
+
 /* tautan lama seperti #pinapos atau #pinapos-privasi */
-const lawas=()=>{const m=location.hash.replace('#cuciaja','#pinawash').replace('#it-asset','#pinait').match(/^#(pinapos|pinagym|pinawash|pinait|pinaundangan|bellin|lantunin|al-quran|asker)(?:-(ketentuan|privasi|keamanan))?$/);if(m&&(m[2]||m[1]!=='asker'))location.replace(h(m[1])+'/'+(m[2]?m[2]+'/':''))};
+const lawas=()=>{const m=location.hash.replace('#cuciaja','#pinawash').replace('#it-asset','#pinait').match(/^#(pinapos|pinagym|pinawash|pinait|pinaundangan|pinapdf|bellin|lantunin|al-quran|asker)(?:-(ketentuan|privasi|keamanan))?$/);if(m&&(m[2]||m[1]!=='asker'))location.replace(h(m[1])+'/'+(m[2]?m[2]+'/':''))};
 if(H){lawas();addEventListener('hashchange',lawas);
 
 function pick(a,arah=1){if(a===cur)return;cur=a;for(const[k,v]of[['c',a.warna],['t',a.tinta],['a',a.aksen],['d',a.diaksen],['l',R.terang(a.tinta)?a.warna:a.tinta]])document.documentElement.style.setProperty('--'+k,v);
@@ -72,7 +78,7 @@ function msg(){const n=$('nm').value.trim(),b=$('bt').value.trim();const isi=t('
 $('us').onclick=e=>{if(e.target.tagName==='BUTTON'){us=e.target.textContent;msg()}};$('nm').oninput=$('bt').oninput=msg;msg();
 
 
-fetch(h('apps.json')).then(r=>r.json()).then(d=>{A=d;cur=A[0];
+fetch(h('apps.json')).then(r=>r.json()).then(d=>{A=d;cur=A[0];if(apk)pasangApk();if(pdf)pasangPdf();
  /* slide otomatis: garis di bawah ikon aktif terisi 5 detik, lalu pindah ke aplikasi berikutnya */
  const S=A.filter(a=>R.punyaLayar(a)),geser=n=>{const i=S.indexOf(cur),b=S[(i+n+S.length)%S.length];pick(b,n);siap(S[(S.indexOf(b)+1)%S.length])};
  const sm=()=>matchMedia('(max-width:640px)').matches?'m':'d',siap=a=>[...a.layar.slice(0,1),...a.hp.slice(0,2),`bg/${a.latar}-${sm()}1.webp`,`bg/${a.latar}-${sm()}2.webp`].forEach(u=>{new Image().src=u});

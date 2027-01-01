@@ -10,7 +10,7 @@ globalThis.KAMUS={
 "Ketentuan {n}":"{n} terms","Privasi {n}":"{n} privacy","Keamanan {n}":"{n} security",
 "Kembali ke daftar dokumen":"Back to all documents","Kembali ke {n}":"Back to {n}",
 "Aplikasi":"App","Jenis dokumen":"Document type",
-"Diperbarui 1 Januari 2027":"Updated January 1, 2027","Diperbarui 31 Desember 2026":"Updated December 31, 2026",
+"Diperbarui 1 Januari 2027":"Updated January 1, 2027","Diperbarui 2 Januari 2027":"Updated January 2, 2027","Diperbarui 31 Desember 2026":"Updated December 31, 2026",
 "Catatan terjemahan":"This is a translation. If it differs from the Indonesian version, the Indonesian version applies.",
 "Melaporkan celah keamanan":"Reporting a security issue",
 "Jika Anda menemukan celah, beri tahu ASKER lewat kontak di bawah sebelum menyebarkannya. Sertakan langkah untuk mengulangnya.":"If you find a security issue, tell ASKER through the contact below before sharing it. Include the steps to reproduce it.",
