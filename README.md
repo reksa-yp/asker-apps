@@ -8,7 +8,10 @@ Landing page untuk semua aplikasi buatan ASKER. Situs statis di https://asker.hd
 |---|---|
 | Aplikasi, harga, fitur, tombol, dan teks SEO | `apps.json` |
 | Ketentuan, privasi, dan keamanan | `legal.json` |
-| Isi halaman depan dan tanya jawab | `src/home.html` |
+| Isi halaman depan dan tanya jawab | `src/home.html` dan `src/home.en.html` |
+| Halaman Tentang saya | `src/tentang.html` dan `src/tentang.en.html` |
+| Terjemahan Inggris isi aplikasi dan dokumen | `src/en.json` |
+| Terjemahan Inggris tombol dan pesan | `assets/en.js` |
 | Warna, ukuran, dan tata letak | `src/site.css` |
 | Nomor WhatsApp | `assets/render.js` dan `build.mjs` |
 
@@ -19,6 +22,10 @@ node build.mjs
 ```
 
 Jangan mengubah `index.html`, `sitemap.xml`, atau isi folder tiap aplikasi secara langsung. Semuanya ditimpa saat dibuat ulang.
+
+## Dua bahasa
+
+Bahasa Indonesia di alamat utama, bahasa Inggris di `en/`. Setiap mengubah teks Indonesia, tambahkan terjemahannya di `src/en.json` dengan teks Indonesia yang persis sama sebagai kunci. `node build.mjs` akan menyebutkan teks yang belum diterjemahkan.
 
 ## Menambah aplikasi
 
