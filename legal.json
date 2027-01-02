@@ -377,37 +377,41 @@
   "privasi": [
    [
     "File Anda",
-    "Dokumen dibuka dan diolah di komputer Anda. ASKER tidak menerima isi, nama, atau salinannya."
+    "Dokumen dibuka dan diolah di komputer atau HP Anda. ASKER tidak menerima isi, nama, atau salinannya."
    ],
    [
-    "Data di komputer",
-    "Pengaturan, daftar file terakhir, catatan, dan gambar tanda tangan yang Anda simpan berada di komputer Anda."
+    "Data di perangkat",
+    "Pengaturan, daftar file terakhir, catatan, dan gambar tanda tangan yang Anda simpan berada di komputer atau HP Anda. Di Android, salinan PDF yang Anda buka juga disimpan di dalam aplikasi sampai Anda menghapusnya dari daftar."
    ],
    [
     "Pemeriksaan versi baru",
-    "PinaPDF menghubungi GitHub untuk memeriksa versi baru. GitHub dapat mencatat alamat IP komputer."
+    "PinaPDF menghubungi GitHub untuk memeriksa versi baru. GitHub dapat mencatat alamat IP perangkat Anda."
    ],
    [
     "Donasi",
-    "PinaPDF mengirim kode acak komputer Anda ke server ASKER di Cloudflare untuk mengecek apakah donasinya sudah masuk. Server menyimpan kode, waktu, dan nominal. Untuk donasi tanpa kode, nama dan pesannya juga disimpan, paling lama sekitar 90 hari. ASKER menerima pemberitahuan donasi lewat Telegram."
+    "PinaPDF mengirim kode donasi perangkat Anda ke server ASKER di Cloudflare untuk mengecek apakah donasinya sudah masuk. Server menyimpan kode, waktu, dan nominal. Untuk donasi tanpa kode, nama dan pesannya juga disimpan, paling lama sekitar 90 hari. ASKER menerima pemberitahuan donasi lewat Telegram. Di Android, kode itu dibuat dari ID Android yang sudah disamarkan; ID aslinya tidak dikirim."
    ],
    [
     "Kotak saran",
     "Kalau Anda mengirim saran, yang terkirim adalah isi pesan, kontak bila diisi, serta versi dan bahasa aplikasi. Pesan disimpan di server ASKER dan diteruskan ke Telegram ASKER. Alamat IP tidak disimpan, hanya kode acak harian untuk mencegah spam."
    ],
    [
+    "Izin di Android",
+    "PinaPDF hanya meminta akses internet. File dan foto dibuka lewat pemilih file Android, jadi aplikasi tidak bisa melihat file lain di HP Anda."
+   ],
+   [
     "Menghapus data",
-    "Copot PinaPDF dari Windows, lalu hapus folder PinaPDF di %APPDATA%. Untuk menghapus saran yang sudah dikirim, hubungi ASKER."
+    "Di Windows, copot PinaPDF lalu hapus folder PinaPDF di %APPDATA%. Di Android, mencopot PinaPDF menghapus semua datanya. Untuk menghapus saran yang sudah dikirim, hubungi ASKER."
    ]
   ],
   "keamanan": [
    [
-    "Diolah di komputer sendiri",
+    "Diolah di perangkat sendiri",
     "Semua fitur PDF, termasuk pengenalan teks hasil scan, berjalan tanpa mengirim dokumen ke server."
    ],
    [
     "Unduhan resmi",
-    "Pasang PinaPDF hanya dari link di situs ini atau dari halaman rilis resminya di GitHub. Installernya belum memakai sertifikat penerbit, jadi Windows dapat menampilkan peringatan."
+    "Pasang PinaPDF hanya dari link di situs ini atau dari halaman rilis resminya di GitHub. Installer Windows belum memakai sertifikat penerbit dan APK dipasang dari luar Play Store, jadi Windows atau Android dapat menampilkan peringatan."
    ],
    [
     "Pembaruan",

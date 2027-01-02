@@ -53,6 +53,11 @@ document.addEventListener('click',e=>{const a=e.target.closest(PDF);if(!a||e.ctr
  navigator.userAgentData?.getHighEntropyValues?.(['bitness','wow64']).then(v=>{const n=v.bitness==='32'&&!v.wow64?32:v.bitness?64:bit;if(n!==bit&&d.open){bit=n;gambar()}}).catch(()=>{});
  gambar();d.onclick=x=>{const l=x.target.closest('a[href]');if(x.target===d||x.target.closest('button')||l)setTimeout(()=>d.close())};d.onclose=()=>{d.remove();a.focus()};document.body.append(d);d.showModal();if(!pdf?.lama)rilisPdf().then(()=>{if(d.open&&pdf?.lama){gambar();d.querySelector('a').focus()}})});
 
+/* APK PinaPDF: rilis Android memakai tag android-1.2.3, terpisah dari rilis Windows */
+const APK='a[href*="/PinaPDF-Android-"]';if(document.querySelector(APK)||H)fetch('https://api.github.com/repos/reksa-yp/PinaPDF/releases?per_page=30').then(r=>r.ok?r.json():[]).then(d=>{
+ const u=d.find(r=>/^android-/.test(r.tag_name)&&r.assets.some(x=>x.name.endsWith('.apk')))?.assets.find(x=>x.name.endsWith('.apk')).browser_download_url;
+ if(!u?.startsWith('https://github.com/reksa-yp/PinaPDF/'))return;document.querySelectorAll(APK).forEach(x=>x.href=u);if(H){const c=A.find(a=>a.id==='pinapdf'),b=c?.tombol.find(x=>x[1].includes('/PinaPDF-Android-'));if(b)b[1]=u}}).catch(()=>{});
+
 /* tautan lama seperti #pinapos atau #pinapos-privasi */
 const lawas=()=>{const m=location.hash.replace('#cuciaja','#pinawash').replace('#it-asset','#pinait').match(/^#(pinapos|pinagym|pinawash|pinait|pinaundangan|pinapdf|bellin|lantunin|al-quran|asker)(?:-(ketentuan|privasi|keamanan))?$/);if(m&&(m[2]||m[1]!=='asker'))location.replace(h(m[1])+'/'+(m[2]?m[2]+'/':''))};
 if(H){lawas();addEventListener('hashchange',lawas);
