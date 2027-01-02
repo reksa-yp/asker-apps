@@ -1,9 +1,7 @@
 {
- "versi": "2.2.1",
- "apk": "https://asker.hdt-bersama.web.id/al-quran/app/unduh/Al-Quran-2.2.1.apk",
+ "versi": "2.3",
+ "apk": "https://asker.hdt-bersama.web.id/al-quran/app/unduh/Al-Quran-2.3.apk",
  "isi": [
-  "Tombol Periksa update di Pengaturan dan Tentang aplikasi",
-  "Versi baru juga diperiksa saat Anda kembali membuka aplikasi",
-  "Ajakan infaq hilang sendiri setelah infaq Anda masuk"
+  "Beri rating dan ulasan langsung dari aplikasi, dengan nama atau anonim"
  ]
 }
