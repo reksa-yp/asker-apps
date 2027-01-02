@@ -150,6 +150,7 @@ footer strong{display:block;font:700 25px/1 Gabarito,sans-serif;margin-bottom:12
 footer .c{color:#b9bec2;font-size:14px;padding-bottom:28px}
 .dt h1 span{display:block;font-size:.52em;line-height:1.25;margin-top:8px;font-weight:500}
 .ab{max-width:74ch;margin-top:26px}.ab p+p{margin-top:10px}.ab h2,.qa h2{font-size:24px;margin-bottom:8px}
+.nw{max-width:74ch;margin-top:36px}.nw h2{font-size:24px;margin-bottom:2px}.nw ul{margin:8px 0 0;padding-left:20px}.nw li+li{margin-top:5px}.nw details{margin-top:12px}.nw summary{cursor:pointer;font-weight:600;padding:6px 0}.nw>.nt:last-child{margin-top:14px}
 .qa{max-width:74ch;margin-top:32px}.qa h3{font-size:18px;margin:14px 0 2px}
 @media(max-width:900px){#hu:not([hidden]),.hero .row:has(#hu:not([hidden])) .b{padding-inline:9px;font-size:14px}.hero .row:has(#hu:not([hidden])){gap:6px}}
 

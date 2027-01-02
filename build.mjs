@@ -13,7 +13,7 @@ const hariIni=new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Jakarta'});
 const lama=existsSync('sitemap.xml')?Object.fromEntries([...baca('sitemap.xml','utf8').matchAll(/<loc>(.*?)<\/loc><lastmod>(.*?)<\/lastmod>/g)].map(m=>[m[1],m[2]])):{};
 const peta=[];
 /* terjemahan isi apps.json dan legal.json; teks yang belum ada di src/en.json dilaporkan di akhir */
-const TETAP=new Set(['id','ikon','latar','warna','tinta','aksen','diaksen','kategori','layar','hp']),belum=new Set();
+const TETAP=new Set(['id','ikon','latar','warna','tinta','aksen','diaksen','kategori','layar','hp','versi']),belum=new Set();
 const alih=v=>typeof v==='string'?(!v||/^(https?:|[a-z-]+\/)/.test(v)?v:EN[v]??(belum.add(v),v)):Array.isArray(v)?v.map(alih):v&&typeof v==='object'?Object.fromEntries(Object.entries(v).map(([k,x])=>[k,TETAP.has(k)?x:alih(x)])):v;
 const AE=alih(AI),LE=alih(LI);
 mkdirSync('en',{recursive:true});tulis('en/apps.json',JSON.stringify(AE)+'\n');

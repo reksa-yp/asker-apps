@@ -43,13 +43,17 @@ ${k==='keamanan'?`<h2>${t('Melaporkan celah keamanan')}</h2><p>${t('Jika Anda me
 const paket=a=>{const P=a.paket;return P?`<div class="pk" id="paket"><h2>${esc(P.judul)}</h2>${P.pengantar?`<p class="nt">${esc(P.pengantar)}</p>`:''}<div class="pg">${P.daftar.map(p=>`<article${p.saran?' class="on"':''}><h3>${esc(p.nama)}${p.saran?`<span>${t('Disarankan')}</span>`:''}</h3><b>${esc(p.harga)}</b><ul>${p.isi.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><a class="b ${p.saran?'b1':'bk'}" href="${esc(wa(t('Halo ASKER, saya tertarik dengan {n} paket {p}. Boleh minta info lebih lanjut?',{n:a.nama,p:p.nama})))}">${t('Tanya paket {p}',{p:esc(p.nama)})}</a></article>`).join('')}</div>
 <h3>${t('Tambahan (opsional)')}</h3><dl>${P.tambahan.map(x=>`<div><dt>${esc(x[0])}</dt><dd>${esc(x[1])}</dd></div>`).join('')}</dl>${P.catatan.map(x=>`<p class="nt">${esc(x)}</p>`).join('')}${P.tautan?`<p class="nt"><a href="${h(esc(P.tautan[1]))}">${esc(P.tautan[0])}</a></p>`:''}</div>
 `:''};
+/* perubahan tiap versi: yang terbaru terbuka, versi sebelumnya dilipat */
+const baru=a=>{const B=a.baru;if(!B)return'';const isi=b=>`<p class="nt">${esc(b.tanggal)}</p><ul>${b.isi.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+ return `<div class="nw" id="baru"><h2>${t('Yang baru di versi {v}',{v:esc(B[0].versi)})}</h2>${isi(B[0])}${B.slice(1).map(b=>`<details><summary>${t('Versi {v}',{v:esc(b.versi)})}</summary>${isi(b)}</details>`).join('')}${a.rilis?`<p class="nt"><a href="${esc(a.rilis)}">${t('Semua versi di GitHub')}</a></p>`:''}</div>
+`};
 const lain=A=>A.map(x=>`<a href="${h(esc(x.id))}/"><img src="${esc(x.ikon)}" width="32" height="32" loading="lazy" alt="">${esc(x.nama)}</a>`).join('');
 const detail=(A,a)=>{const b=aksi(a),S=a.seo;
  const imgs=[...a.layar.map((s,i)=>[s,t('Tampilan {n} di komputer',{n:a.nama})+(i?' '+(i+1):'')]),...a.hp.map((s,i)=>[s,t('Tampilan {n} di HP',{n:a.nama})+(i?' '+(i+1):'')])].map(([s,t])=>`<img src="${esc(s)}" alt="${esc(t)}">`).join('');
  return `<section class="field dt px">${plate(a.latar)}<div class="w"><a class="back" href="${h('./#aplikasi')}">${t('Kembali ke semua aplikasi')}</a><div class="g"><div><img class="ic" src="${esc(a.ikon)}" width="52" height="52" alt="Logo ${esc(a.nama)}"><h1>${esc(a.nama)}<span>${esc(S.kunci)}</span></h1><p class="q">${esc(a.isi)}</p><div class="row">${b.map((t,i)=>`<a class="b ${i?'b2':'b1'}" href="${esc(t[1])}">${esc(t[0])}</a>`).join('')}<a class="b ${b.length?'b2':'b1'}" href="${esc(wa(t('Halo ASKER, saya tertarik dengan {n}. Boleh minta info lebih lanjut?',{n:a.nama})))}">${t('Tanya lewat WhatsApp')}</a></div></div>${imgs?`<div class="shots" tabindex="0" role="group" aria-label="${esc(t('Tangkapan layar {n}',{n:a.nama}))}">${imgs}</div>`:''}</div></div></section>
 <section class="w sec" style="padding-top:20px"><div class="price"><b>${esc(a.harga)}</b><span>${esc(a.hargaKet)}</span></div>
 <div class="fx">${a.fitur.map(x=>`<div><h2>${esc(x[0])}</h2><p>${esc(x[1])}</p></div>`).join('')}</div>
-${paket(a)}<div class="ab"><h2>${t('Tentang {n}',{n:esc(a.nama)})}</h2>${S.tentang.map(p=>`<p>${esc(p)}</p>`).join('')}</div>
+${paket(a)}${baru(a)}<div class="ab"><h2>${t('Tentang {n}',{n:esc(a.nama)})}</h2>${S.tentang.map(p=>`<p>${esc(p)}</p>`).join('')}</div>
 ${S.tanya.length?`<div class="qa"><h2>${t('Pertanyaan tentang {n}',{n:esc(a.nama)})}</h2>${S.tanya.map(x=>`<h3>${esc(x[0])}</h3><p>${esc(x[1])}</p>`).join('')}</div>`:''}
 <h2 style="margin-top:36px;font-size:24px">${t('Dokumen {n}',{n:esc(a.nama)})}</h2>${lk(a)}
 <h2 style="margin-top:28px;font-size:24px">${t('Aplikasi lain')}</h2><div class="next">${lain(A.filter(x=>x!==a))}</div></section>`};

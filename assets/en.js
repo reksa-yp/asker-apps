@@ -37,7 +37,7 @@ globalThis.KAMUS={
 "Halo ASKER, saya tertarik dengan {n}. Boleh minta info lebih lanjut?":"Hello ASKER, I am interested in {n}. Could you tell me more?",
 "Tanya lewat WhatsApp":"Ask on WhatsApp",
 "Tangkapan layar {n}":"{n} screenshots",
-"Tentang {n}":"About {n}","Pertanyaan tentang {n}":"Questions about {n}","Dokumen {n}":"{n} documents",
+"Tentang {n}":"About {n}","Yang baru di versi {v}":"What’s new in version {v}","Versi {v}":"Version {v}","Semua versi di GitHub":"All versions on GitHub","Pertanyaan tentang {n}":"Questions about {n}","Dokumen {n}":"{n} documents",
 "Aplikasi lain":"Other apps",
 "Semua":"All","Unduh":"Download",
 "Tidak ada aplikasi yang cocok. Coba kata lain, atau":"No matching apps. Try another word, or",
