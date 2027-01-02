@@ -23,6 +23,10 @@ node build.mjs
 
 Jangan mengubah `index.html`, `sitemap.xml`, atau isi folder tiap aplikasi secara langsung. Semuanya ditimpa saat dibuat ulang.
 
+## Unduhan, rating, dan ulasan
+
+Jumlah unduhan dihitung dari GitHub Releases setiap 6 jam ke `unduhan.json` (`tools/unduhan.mjs`). Rating dan ulasan disimpan di server donasi dan ditampilkan oleh `assets/nilai.js`. Ulasan langsung tampil; balas atau hapus lewat ASKER Admin.
+
 ## Dua bahasa
 
 Bahasa Indonesia di alamat utama, bahasa Inggris di `en/`. Setiap mengubah teks Indonesia, tambahkan terjemahannya di `src/en.json` dengan teks Indonesia yang persis sama sebagai kunci. `node build.mjs` akan menyebutkan teks yang belum diterjemahkan.

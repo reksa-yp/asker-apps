@@ -1,0 +1,26 @@
+# Memperbarui jumlah unduhan di unduhan.json setiap 6 jam.
+name: Hitung unduhan
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [tools/unduhan.mjs]
+permissions:
+  contents: write
+jobs:
+  hitung:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - run: node tools/unduhan.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: |
+          git diff --quiet -- unduhan.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qam "Jumlah unduhan terbaru"
+          git pull -q --rebase && git push -q

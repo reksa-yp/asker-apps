@@ -60,7 +60,7 @@ ${isi}
 <div class="l"><a href="${h('./#aplikasi')}">${L('Semua aplikasi','All apps')}</a><a href="${h('./#jasa')}">${L('Jasa pembuatan aplikasi','App development')}</a><a href="${h('tentang/')}">${L('Tentang saya','About me')}</a></div>
 <div class="l">${Object.keys(R.JD).map(k=>`<a href="${h(`asker/${k}/`)}">${R.jdl(k)}</a>`).join('')}</div></div>
 <p class="c">© 2026 ASKER. ${L('Isi layar aplikasi memakai data contoh.','Screenshots show the Indonesian version with sample data.')}</p></div></footer>
-${en?'<script src="assets/en.js" defer></script>':''}<script src="assets/render.js" defer></script><script src="assets/site.js" defer></script>
+${en?'<script src="assets/en.js" defer></script>':''}<script src="assets/render.js" defer></script><script src="assets/site.js" defer></script>${home||isi.includes('id="ulasan"')?'<script src="assets/nilai.js" defer></script>':''}
 </body>
 </html>
 `.replace(/<a (?=[^>]*href="https:)(?![^>]*target=)/g,'<a target="_blank" rel="noopener" ');

@@ -16,6 +16,10 @@
    [
     "Hak cipta",
     "Nama, logo, tampilan, dan isi situs ini milik ASKER, kecuali bagian yang dinyatakan open source."
+   ],
+   [
+    "Ulasan pengguna",
+    "Ulasan langsung tampil dan menjadi tanggung jawab penulisnya. ASKER dapat menghapus spam, link, kata kasar, data pribadi, atau isi yang melanggar hukum. Penilaian rendah tidak dihapus hanya karena rendah."
    ]
   ],
   "privasi": [
@@ -26,6 +30,14 @@
    [
     "Pesan WhatsApp",
     "Pesan baru sampai ke ASKER setelah Anda menekan kirim di WhatsApp. Nomor dan isi pesan dipakai untuk membalas permintaan Anda, tidak dijual, dan tidak dibagikan untuk iklan."
+   ],
+   [
+    "Penilaian dan ulasan",
+    "Saat Anda mengirim penilaian, server ASKER di Cloudflare menyimpan jumlah bintang, ulasan, waktu, dan nama yang Anda isi. Jika memilih anonim, nama tidak dikirim. Semuanya tampil di situs ini, dan ASKER menerima pemberitahuannya lewat Telegram. Browser Anda menyimpan kode acak supaya satu perangkat hanya menilai satu kali; server hanya menyimpan sidiknya. Alamat IP tidak disimpan, hanya sidik harian untuk mencegah spam. Untuk menghapus ulasan, hubungi ASKER."
+   ],
+   [
+    "Jumlah unduhan",
+    "Angkanya diambil dari GitHub. Untuk Al-Quran dan Lantunin, halaman unduhnya mengirim nama aplikasinya ke server ASKER saat tombol unduh APK ditekan. Yang disimpan hanya jumlahnya, ditambah sidik harian supaya unduhan yang sama tidak dihitung dua kali."
    ],
    [
     "Pelacakan",
