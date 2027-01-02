@@ -90,11 +90,20 @@ fetch(h('apps.json')).then(r=>r.json()).then(d=>{A=d;cur=A[0];if(apk)pasangApk()
  /* slide otomatis: garis di bawah ikon aktif terisi 5 detik, lalu pindah ke aplikasi berikutnya */
  const S=A.filter(a=>R.punyaLayar(a)),geser=n=>{const i=S.indexOf(cur),b=S[(i+n+S.length)%S.length];pick(b,n);siap(S[(S.indexOf(b)+1)%S.length])};
  const sm=()=>matchMedia('(max-width:640px)').matches?'m':'d',siap=a=>[...a.layar.slice(0,1),...a.hp.slice(0,2),`bg/${a.latar}-${sm()}1.webp`,`bg/${a.latar}-${sm()}2.webp`].forEach(u=>{new Image().src=u});
- $('dock').onclick=e=>{const b=e.target.closest('button');if(b){const a=S.find(a=>a.id===b.dataset.id);pick(a,S.indexOf(a)-S.indexOf(cur))}};
+ $('dock').onclick=e=>{const b=e.target.closest('button');if(b&&!$('dock').classList.contains('tarik')){const a=S.find(a=>a.id===b.dataset.id);pick(a,S.indexOf(a)-S.indexOf(cur))}};
+ /* baris aplikasi: geser dengan usapan, tarikan mouse, atau tombol panah */
+ {const d=$('dock'),l=$('dl'),r=$('dr');let x0=null,s0=0;
+ const ujung=()=>{const m=d.scrollWidth-d.clientWidth,k=d.scrollLeft>4,n=d.scrollLeft<m-4;l.hidden=r.hidden=m<5;l.disabled=!k;r.disabled=!n;d.style.setProperty('--ki',k?'28px':'0px');d.style.setProperty('--ka',n?'28px':'0px')};
+ d.addEventListener('scroll',ujung,{passive:true});addEventListener('resize',ujung);ujung();ujung();
+ l.onclick=()=>d.scrollBy({left:-d.clientWidth*.7,behavior:'smooth'});r.onclick=()=>d.scrollBy({left:d.clientWidth*.7,behavior:'smooth'});
+ d.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'&&!e.button){x0=e.clientX;s0=d.scrollLeft}});
+ addEventListener('pointermove',e=>{if(x0===null)return;if(Math.abs(e.clientX-x0)>5)d.classList.add('tarik');if(d.classList.contains('tarik'))d.scrollLeft=s0-e.clientX+x0});
+ addEventListener('pointerup',()=>{x0=null;setTimeout(()=>d.classList.remove('tarik'))});
+ let usap;d.addEventListener('touchstart',()=>{clearTimeout(usap);hold('usap',true)},{passive:true});for(const k of['touchend','touchcancel'])d.addEventListener(k,()=>{usap=setTimeout(()=>hold('usap',false),3000)})}
  $('dock').addEventListener('animationend',e=>{if(e.animationName==='bar')geser(1)});
  const tahan={};const hold=(k,v)=>{tahan[k]=v;H.classList.toggle('hold',Object.values(tahan).some(Boolean))};
  const io=new IntersectionObserver(e=>hold('luar',!e[e.length-1].isIntersecting),{threshold:.35});io.observe($('stage'));
- if(matchMedia('(hover:hover)').matches)for(const x of[$('dock'),$('hb').parentElement]){x.onmouseenter=()=>hold('kursor',true);x.onmouseleave=()=>hold('kursor',false)}
+ if(matchMedia('(hover:hover)').matches)for(const x of[$('dock').parentElement,$('hb').parentElement]){x.onmouseenter=()=>hold('kursor',true);x.onmouseleave=()=>hold('kursor',false)}
  H.addEventListener('focusin',e=>hold('fokus',e.target.id!=='ps'&&e.target.matches(':focus-visible')));H.addEventListener('focusout',()=>hold('fokus',false));
  $('ps').onclick=()=>{const o=H.classList.toggle('stop');$('ps').setAttribute('aria-label',t(o?'Jalankan slide otomatis':'Hentikan slide otomatis'))};
  let tx=null,ty=0;$('stage').addEventListener('touchstart',e=>{tx=e.touches[0].clientX;ty=e.touches[0].clientY},{passive:true});
