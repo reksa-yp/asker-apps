@@ -6,7 +6,7 @@ const SUMBER={
  pinapos:['demo-kasirku',/^(PinaPos|Kasirku)\b.*\.(apk|exe)$/],
  pinawash:['demo-kasirku',/^(PinaWash|CuciAja)\b.*\.apk$/],
  pinait:['it-asset-management-demo',/^(pinait|asker-it-asset)\.zip$/],
- pinapdf:['PinaPDF',/^PinaPDF-Setup-.*\.exe$/],
+ pinapdf:['PinaPDF',/^PinaPDF-(Setup-.*\.exe|Android-.*\.apk)$/],
  bellin:['BELLin',/^BELLin-.*\.(exe|zip)$/]};
 const lama=existsSync('unduhan.json')?JSON.parse(baca('unduhan.json','utf8')):{},rilis={},hasil={};
 for(const [id,[repo,pola]] of Object.entries(SUMBER)){
