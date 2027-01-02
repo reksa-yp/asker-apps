@@ -39,17 +39,8 @@ Bahasa Indonesia di alamat utama, bahasa Inggris di `en/`. Setiap mengubah teks 
 
 ## Aplikasi Al-Quran
 
-Aplikasinya ada di `al-quran/app/` (versi browser sekaligus isi APK) dan kode Android-nya di `src/al-quran/android/`. Folder itu tidak disentuh `build.mjs`.
+Aplikasinya ada di repo [Al-Quran](https://github.com/reksa-yp/Al-Quran) dan dibuka di https://quran.hdt-bersama.web.id/. Cara merilisnya tertulis di README repo itu.
 
-Untuk merilis versi baru:
-
-1. Ubah `VERSI` dan tambah catatan di urutan teratas `CATATAN` dalam `al-quran/app/index.html`. Catatan ini tampil sebagai pop up setelah pengguna memperbarui.
-2. Ubah `INTI` di `al-quran/app/sw.js`. Ubah `DATA` hanya kalau isi `data/` atau `fonts/` berubah.
-3. Naikkan `versionCode` dan `versionName` di `src/al-quran/android/AndroidManifest.xml`.
-4. Jalankan `src/al-quran/android/build.sh` (kebutuhannya tertulis di berkas itu) dengan kunci tanda tangan yang sama. Kunci berbeda membuat aplikasi lama tidak bisa diperbarui. Simpan hasilnya di `al-quran/app/unduh/Al-Quran-X.Y.apk`.
-5. Isi `al-quran/app/versi.json` dengan versi, link APK, dan catatan yang sama. File inilah yang memunculkan pop up pembaruan di HP pengguna.
-6. Samakan link dan bagian `baru` di `apps.json`, lalu jalankan `node build.mjs`.
-
-Kunci tanda tangan (`.jks`) dan sandinya tidak boleh diunggah ke repo ini.
+Folder `al-quran/app/` di sini hanya mengalihkan alamat lama. `versi.json` dan APK di dalamnya jangan dihapus: aplikasi Android versi 2.0 memeriksa pembaruan dari alamat itu.
 
 © 2026 ASKER. All rights reserved.
