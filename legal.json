@@ -176,6 +176,10 @@
     "Kamera dipakai untuk memindai QR saat check-in. Bluetooth atau USB dipakai untuk printer dan scanner."
    ],
    [
+    "Rating dan ulasan",
+    "Sebelum mengajak Anda memberi rating, aplikasi PinaGym di perangkat admin mengirim kode gym Anda (misalnya GYMM-XXXX-XXXX) ke server ASKER di Cloudflare untuk mengecek apakah rating sudah pernah diberikan. Kalau Anda memberi rating, kode itu dikirim bersama jumlah bintang, ulasan, dan nama yang Anda isi. Jika memilih anonim, nama tidak dikirim. Bintang, nama, dan ulasannya tampil di situs ASKER, dan ASKER menerima pemberitahuannya lewat Telegram. Kode dipakai supaya satu gym hanya menilai satu kali; server hanya menyimpan sidiknya. Alamat IP tidak disimpan, hanya sidik harian untuk mencegah spam. Untuk menghapus ulasan, hubungi ASKER."
+   ],
+   [
     "Menghapus data",
     "Admin bisa menghapus member di aplikasi. Member yang ingin datanya dihapus dapat memintanya ke pengelola gym."
    ]
