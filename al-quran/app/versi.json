@@ -1,13 +1,9 @@
 {
- "versi": "2.0",
- "apk": "https://asker.hdt-bersama.web.id/al-quran/app/unduh/Al-Quran-2.0.apk",
+ "versi": "2.2.1",
+ "apk": "https://asker.hdt-bersama.web.id/al-quran/app/unduh/Al-Quran-2.2.1.apk",
  "isi": [
-  "Tampilan baru dengan logo baru, lebih ringkas dan nyaman di mata, termasuk tema gelap",
-  "Geser bilah mushaf untuk melompat ke halaman mana pun",
-  "Pita emas menandai bacaan terakhir Anda",
-  "Mode hafalan: ayat disamarkan, ketuk untuk melihatnya",
-  "Cubit layar untuk membesarkan tulisan",
-  "Ayat bisa dibagikan ke aplikasi lain",
-  "Ada pemberitahuan saat versi baru tersedia"
+  "Tombol Periksa update di Pengaturan dan Tentang aplikasi",
+  "Versi baru juga diperiksa saat Anda kembali membuka aplikasi",
+  "Ajakan infaq hilang sendiri setelah infaq Anda masuk"
  ]
 }
