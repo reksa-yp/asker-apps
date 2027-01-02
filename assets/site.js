@@ -63,7 +63,7 @@ function pick(a,arah=1){if(a===cur)return;cur=a;for(const[k,v]of[['c',a.warna],[
  n.className='sl'+(a.layar.length?'':' two')+' in'+mundur;n.innerHTML=R.slide(a);
  st.querySelectorAll('.out').forEach(o=>o.remove());if(lama){lama.className=lama.className.replace(/ in| rev/g,'')+' out'+mundur;setTimeout(()=>lama.remove(),460)}st.append(n);
  const b0=R.aksi(a)[0];$('hp').innerHTML=`<b>${esc(a.nama)}</b>${esc(a.ringkas)}`;$('hb').textContent=b0[0].startsWith(t('Unduh'))?t('Unduh'):b0[0];$('hb').href=b0[1];$('hd').href=h(a.id)+'/';const un=a.tombol.slice(1).find(x=>x[0].startsWith(t('Unduh')));$('hu').hidden=!un;if(un)$('hu').href=un[1];
- document.querySelectorAll('#dock button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.id===a.id))}
+ document.querySelectorAll('#dock button').forEach(b=>{const on=b.dataset.id===a.id;b.setAttribute('aria-pressed',on);if(on){const d=b.parentElement;d.scrollTo({left:b.offsetLeft-(d.clientWidth-b.offsetWidth)/2,behavior:'smooth'})}})}
 function list(){const q=$('q').value.trim().toLowerCase();
  $('cat').innerHTML=R.tiles(A.filter(a=>(f===t('Semua')||a.kelompok===f)&&(a.nama+a.ringkas+a.isi+a.fitur.flat().join()).toLowerCase().includes(q)))||`<p class="none">${t('Tidak ada aplikasi yang cocok. Coba kata lain, atau')} <a href="${h('./#jasa')}">${t('ceritakan kebutuhan Anda')}</a>.</p>`;
  document.querySelectorAll('#fil button').forEach(b=>b.setAttribute('aria-pressed',b.textContent===f))}
