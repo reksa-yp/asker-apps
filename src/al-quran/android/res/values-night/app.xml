@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <color name="logo">#156746</color>
+  <color name="latar">#0b1611</color>
+  <style name="App" parent="@android:style/Theme.Material.NoActionBar">
+    <item name="android:windowBackground">@color/latar</item>
+    <item name="android:statusBarColor">@color/logo</item>
+    <item name="android:navigationBarColor">@color/logo</item>
+  </style>
+</resources>

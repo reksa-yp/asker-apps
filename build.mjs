@@ -89,7 +89,7 @@ for(const a of A){const S=a.seo,url=SITUS+h(a.id+'/'),os=[a.jalan.Android&&'Andr
  if(S.tanya.length)data.push({'@type':'FAQPage',mainEntity:S.tanya.map(([q,t])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:t}}))});
  halaman({jalur:a.id+'/',app:a,judul:S.judul,deskripsi:S.deskripsi,isi:R.detail(A,a),gambar,data})}
 for(const a of[...A,R.situs])for(const k of Object.keys(R.JD))
- halaman({jalur:`${a.id}/${k}/`,app:a.warna?a:p,kelas:'solid',judul:`${L(`${JT[k]} ${a.nama}`,`${a.nama}: ${JT[k].toLowerCase()}`)}${a===R.situs?'':' | ASKER'}`,deskripsi:JK[k](a.nama),isi:R.dokumen(A,LG,a,k),indeks:a.id!=='al-quran',
+ halaman({jalur:`${a.id}/${k}/`,app:a.warna?a:p,kelas:'solid',judul:`${L(`${JT[k]} ${a.nama}`,`${a.nama}: ${JT[k].toLowerCase()}`)}${a===R.situs?'':' | ASKER'}`,deskripsi:JK[k](a.nama),isi:R.dokumen(A,LG,a,k),
   data:[org,remah(...(a===R.situs?[]:[[a.nama,a.id+'/']]),[JT[k],`${a.id}/${k}/`])]});
 
 

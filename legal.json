@@ -132,7 +132,23 @@
    [
     "Pesan WhatsApp",
     "Pesan dikirim dari WhatsApp di perangkat gym setelah petugas menekan kirim. Pemakaiannya mengikuti aturan WhatsApp."
-   ], ["Penyimpanan data", "Data tersimpan di perangkat gym. Jika backup online diaktifkan, salinannya juga disimpan di server penyedia database."], ["Batas penyimpanan online", "Jumlah transaksi tidak dibatasi, tetapi ruang penyimpanan online ada batasnya. Untuk gym dengan sekitar 30 transaksi per hari, paket gratis diperkirakan cukup 3 sampai 4 tahun. Angka ini perkiraan, bukan jaminan, dan bisa lebih cepat untuk gym yang lebih ramai."], ["Jika ruang online penuh", "Kasir dan check-in tetap bisa dipakai, tetapi sinkron dan backup online berhenti sampai ruangnya dirapikan atau paketnya di-upgrade. Biaya upgrade tidak termasuk harga PinaGym. Tarif dan batasnya mengikuti penyedia database dan bisa berubah."], ["Backup otomatis", "Backup hanya berjalan saat aplikasi terbuka dan terhubung ke internet. Jangan menghapus data aplikasi atau meng-uninstall selama masih ada data yang menunggu dikirim, karena data itu bisa hilang."]
+   ],
+   [
+    "Penyimpanan data",
+    "Data tersimpan di perangkat gym. Jika backup online diaktifkan, salinannya juga disimpan di server penyedia database."
+   ],
+   [
+    "Batas penyimpanan online",
+    "Jumlah transaksi tidak dibatasi, tetapi ruang penyimpanan online ada batasnya. Untuk gym dengan sekitar 30 transaksi per hari, paket gratis diperkirakan cukup 3 sampai 4 tahun. Angka ini perkiraan, bukan jaminan, dan bisa lebih cepat untuk gym yang lebih ramai."
+   ],
+   [
+    "Jika ruang online penuh",
+    "Kasir dan check-in tetap bisa dipakai, tetapi sinkron dan backup online berhenti sampai ruangnya dirapikan atau paketnya di-upgrade. Biaya upgrade tidak termasuk harga PinaGym. Tarif dan batasnya mengikuti penyedia database dan bisa berubah."
+   ],
+   [
+    "Backup otomatis",
+    "Backup hanya berjalan saat aplikasi terbuka dan terhubung ke internet. Jangan menghapus data aplikasi atau meng-uninstall selama masih ada data yang menunggu dikirim, karena data itu bisa hilang."
+   ]
   ],
   "privasi": [
    [
@@ -502,24 +518,52 @@
  "al-quran": {
   "ketentuan": [
    [
-    "Status",
-    "Aplikasi ini masih disiapkan. Ketentuan lengkap ditulis sebelum aplikasinya dibuka untuk umum."
+    "Penggunaan",
+    "Aplikasi ini gratis untuk siapa saja dan tanpa iklan. Infaq lewat Saweria bersifat sukarela, tidak membuka fitur tambahan, dan dipakai untuk mendukung pengembangan aplikasi."
    ],
    [
-    "Teks Al-Quran",
-    "Sumber teks, bacaan Latin, dan terjemahan akan dicantumkan. Bacaan Latin hanya alat bantu dan tidak menggantikan tulisan Arabnya."
+    "Sumber teks",
+    "Teks Arab Utsmani dan terjemahan Kementerian Agama RI (V1.0.0) bersumber dari QuranEnc.com. Jika membagikan terjemahannya, cantumkan sumbernya dan jangan mengubah isinya."
+   ],
+   [
+    "Bacaan Latin",
+    "Bacaan Latin hanya alat bantu dan tidak menggantikan tulisan Arab. Perbaikan salah ketik pada sebagian ayat belum ditashih."
+   ],
+   [
+    "Menemukan kesalahan",
+    "Jika ada teks yang keliru, beri tahu ASKER lewat WhatsApp dengan menyebut surah dan ayatnya supaya bisa diperbaiki."
    ]
   ],
   "privasi": [
    [
-    "Status",
-    "Belum ada data yang dikumpulkan karena aplikasinya belum tersedia. Kebijakan ini diperbarui sebelum rilis."
+    "Data yang disimpan",
+    "Pita, ayat tersimpan, bacaan terakhir, dan pengaturan disimpan di perangkat Anda dan tidak dikirim ke ASKER. Di Android, data ini bisa ikut tercadangkan ke akun Google Anda bila pencadangan HP aktif."
+   ],
+   [
+    "Koneksi internet",
+    "Aplikasi menghubungi situs ASKER di GitHub Pages untuk memeriksa versi baru, dan EveryAyah.com saat murottal diputar. Keduanya dapat mencatat alamat IP Anda."
+   ],
+   [
+    "Infaq",
+    "Infaq dibayar di situs Saweria. Data yang Anda isi di sana mengikuti kebijakan privasi Saweria."
+   ],
+   [
+    "Menghapus data",
+    "Bersihkan data situs di browser, atau hapus aplikasinya dari HP."
    ]
   ],
   "keamanan": [
    [
-    "Status",
-    "Jangan memasang aplikasi yang mengaku sebagai versi ini sebelum ada link resmi di situs ASKER."
+    "Unduhan resmi",
+    "Pasang aplikasi hanya dari halaman ini. Jangan memasang APK yang dikirim lewat grup atau situs lain."
+   ],
+   [
+    "Izin aplikasi",
+    "Versi Android hanya meminta akses internet. Aplikasi tidak meminta akses kontak, lokasi, kamera, atau file Anda."
+   ],
+   [
+    "Pembaruan",
+    "Saat versi baru tersedia, aplikasi menampilkan pop up dengan daftar perubahan dan link unduhan dari situs ini."
    ]
   ]
  }
