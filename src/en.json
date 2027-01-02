@@ -487,5 +487,19 @@
  "Windows 10 dan 11 64-bit (x64), Windows 10 32-bit (x86), serta Windows 7 dan 8 (x86 dan x64). Pilih versinya saat menekan tombol unduh. Fiturnya sama.": "64-bit Windows 10 and 11 (x64), 32-bit Windows 10 (x86), plus Windows 7 and 8 (x86 and x64). Choose the version when you press the download button. The features are the same.",
  "Periksa hasilnya sebelum membagikan dokumen yang bagian rahasianya ditutup. Kotak penutup menghapus teks di bawahnya, tetapi tidak menghapus gambar.": "Check the result before sharing a document with confidential parts covered. A cover box removes the text below it, but not images.",
  "Versi 32-bit dan Windows 7 / 8": "32-bit and Windows 7 / 8 version",
- "Versi ini memakai Electron 22, mesin terakhir yang mendukung Windows 7. Mesin itu tidak lagi mendapat perbaikan keamanan, jadi buka PDF dari sumber tepercaya saja. Pakai Windows 10 atau 11 64-bit bila memungkinkan.": "This version uses Electron 22, the last engine that supports Windows 7. That engine no longer gets security fixes, so only open PDFs you trust. Use 64-bit Windows 10 or 11 if you can."
+ "Versi ini memakai Electron 22, mesin terakhir yang mendukung Windows 7. Mesin itu tidak lagi mendapat perbaikan keamanan, jadi buka PDF dari sumber tepercaya saja. Pakai Windows 10 atau 11 64-bit bila memungkinkan.": "This version uses Electron 22, the last engine that supports Windows 7. That engine no longer gets security fixes, so only open PDFs you trust. Use 64-bit Windows 10 or 11 if you can.",
+ "Edit, gabung, dan ubah format PDF": "Edit, combine, and convert PDFs",
+ "Baca dan edit PDF, gabungkan banyak file, atau ubah ke Word, Excel, dan PowerPoint. Semua dikerjakan di komputer Anda.": "Read and edit PDFs, combine many files, or convert them to Word, Excel, and PowerPoint. Everything happens on your computer.",
+ "Satukan PDF, Word, Excel, foto, dan file teks. Bisa juga dari klik kanan di File Explorer.": "Put PDFs, Word and Excel files, photos, and text files together, also by right-clicking in File Explorer.",
+ "Urutkan, putar, sisipkan, pisahkan, atau hapus halaman. Nomor halaman dan watermark juga bisa dipasang.": "Reorder, rotate, insert, split, or delete pages. You can also add page numbers and a watermark.",
+ "Ubah format": "Convert",
+ "PDF ke Word, Excel, PowerPoint, JPG, atau PNG. Word dan Excel juga bisa dijadikan PDF.": "PDF to Word, Excel, PowerPoint, JPG, or PNG. Word and Excel files can also become PDFs.",
+ "Printer PDF": "PDF printer",
+ "Cetak dari program apa pun dan hasilnya terbuka sebagai PDF. Untuk Windows 10 dan 11.": "Print from any program and the result opens as a PDF. For Windows 10 and 11.",
+ "Kata sandi dan formulir": "Passwords and forms",
+ "Kunci PDF dengan kata sandi, buka kunci yang kata sandinya Anda tahu, dan isi formulir PDF.": "Lock a PDF with a password, unlock one when you know its password, and fill in PDF forms.",
+ "Windows 10 dan 11 64-bit (x64), Windows 10 32-bit (x86), serta Windows 7 dan 8 (x86 dan x64). Pilih versinya saat menekan tombol unduh. Fiturnya sama, kecuali printer PDF yang hanya ada di Windows 10 dan 11.": "64-bit (x64) Windows 10 and 11, 32-bit (x86) Windows 10, and Windows 7 and 8 (x86 and x64). Choose your version after pressing the download button. The features are the same, except the PDF printer, which needs Windows 10 or 11.",
+ "Aplikasi PDF gratis untuk Windows. Edit, gabung, kompres, dan ubah PDF ke Word, Excel, atau PowerPoint tanpa mengunggah file Anda.": "Free PDF app for Windows. Edit, combine, compress, and convert PDFs to Word, Excel, or PowerPoint without uploading your files.",
+ "Apakah perlu Microsoft Office untuk mengubah format?": "Do I need Microsoft Office to convert files?",
+ "Tidak untuk PDF ke Word, Excel, dan PowerPoint, juga untuk file .docx dan .xlsx ke PDF. File lama (.doc, .xls) dan PowerPoint ke PDF butuh Microsoft Office atau LibreOffice. Periksa hasilnya kalau tata letaknya rumit.": "Not for PDF to Word, Excel, and PowerPoint, or for .docx and .xlsx files to PDF. Older files (.doc, .xls) and PowerPoint to PDF need Microsoft Office or LibreOffice. Check the result when the layout is complex."
 }
