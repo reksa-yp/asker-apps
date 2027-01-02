@@ -232,6 +232,10 @@
     "PinaWash mengirim kode perangkat Anda (misalnya WASH-XXXX-XXXX) ke server ASKER di Cloudflare untuk mengecek apakah donasinya sudah masuk. Cloudflare dapat memproses alamat IP Anda. Server menyimpan kode, waktu, dan nominal. Untuk donasi tanpa kode, nama dan pesannya juga disimpan, paling lama sekitar 90 hari. ASKER menerima pemberitahuan donasi lewat Telegram, berisi nama, nominal, dan pesannya. Data pelanggan dan order tidak ikut dikirim."
    ],
    [
+    "Rating dan ulasan",
+    "Sebelum mengajak Anda memberi rating, PinaWash mengirim kode perangkat Anda (misalnya WASH-XXXX-XXXX) ke server ASKER di Cloudflare untuk mengecek apakah rating sudah pernah diberikan. Kalau Anda memberi rating, kode itu dikirim bersama jumlah bintang, ulasan, dan nama yang Anda isi. Jika memilih anonim, nama tidak dikirim. Bintang, nama, dan ulasannya tampil di situs ASKER, dan ASKER menerima pemberitahuannya lewat Telegram. Kode dipakai supaya satu perangkat hanya menilai satu kali; server hanya menyimpan sidiknya. Alamat IP tidak disimpan, hanya sidik harian untuk mencegah spam. Untuk menghapus ulasan, hubungi ASKER."
+   ],
+   [
     "Menghapus data",
     "Hapus data dari aplikasi, atau hapus aplikasinya dari perangkat. Data yang tidak dibackup tidak bisa dikembalikan."
    ]
@@ -286,6 +290,10 @@
    [
     "Donasi",
     "Saat admin membuka aplikasi, browsernya mengirim kode server PinaIT Anda (misalnya PNIT-XXXX-XXXX) ke server ASKER di Cloudflare untuk mengecek apakah donasinya sudah masuk. Cloudflare dapat memproses alamat IP Anda. Server menyimpan kode, waktu, dan nominal. Untuk donasi tanpa kode, nama dan pesannya juga disimpan, paling lama sekitar 90 hari. ASKER menerima pemberitahuan donasi lewat Telegram, berisi nama, nominal, dan pesannya. Data perusahaan tidak ikut dikirim."
+   ],
+   [
+    "Rating dan ulasan",
+    "Sebelum mengajak Anda memberi rating, browser admin mengirim kode server PinaIT Anda (misalnya PNIT-XXXX-XXXX) ke server ASKER di Cloudflare untuk mengecek apakah rating sudah pernah diberikan. Kalau Anda memberi rating, kode itu dikirim bersama jumlah bintang, ulasan, dan nama yang Anda isi. Jika memilih anonim, nama tidak dikirim. Bintang, nama, dan ulasannya tampil di situs ASKER, dan ASKER menerima pemberitahuannya lewat Telegram. Kode dipakai supaya satu server hanya menilai satu kali; server hanya menyimpan sidiknya. Alamat IP tidak disimpan, hanya sidik harian untuk mencegah spam. Untuk menghapus ulasan, hubungi ASKER."
    ]
   ],
   "keamanan": [
@@ -404,6 +412,10 @@
     "PinaPDF mengirim kode acak komputer Anda ke server ASKER di Cloudflare untuk mengecek apakah donasinya sudah masuk. Server menyimpan kode, waktu, dan nominal. Untuk donasi tanpa kode, nama dan pesannya juga disimpan, paling lama sekitar 90 hari. ASKER menerima pemberitahuan donasi lewat Telegram."
    ],
    [
+    "Rating dan ulasan",
+    "Sebelum mengajak Anda memberi rating, PinaPDF mengirim kode acak komputer Anda (misalnya PINA-XXXX-XXXX) ke server ASKER di Cloudflare untuk mengecek apakah rating sudah pernah diberikan. Kalau Anda memberi rating, kode itu dikirim bersama jumlah bintang, ulasan, dan nama yang Anda isi. Jika memilih anonim, nama tidak dikirim. Bintang, nama, dan ulasannya tampil di situs ASKER, dan ASKER menerima pemberitahuannya lewat Telegram. Kode dipakai supaya satu komputer hanya menilai satu kali; server hanya menyimpan sidiknya. Alamat IP tidak disimpan, hanya sidik harian untuk mencegah spam. Untuk menghapus ulasan, hubungi ASKER."
+   ],
+   [
     "Kotak saran",
     "Kalau Anda mengirim saran, yang terkirim adalah isi pesan, kontak bila diisi, serta versi dan bahasa aplikasi. Pesan disimpan di server ASKER dan diteruskan ke Telegram ASKER. Alamat IP tidak disimpan, hanya kode acak harian untuk mencegah spam."
    ],
@@ -468,6 +480,10 @@
     "BELLin mengirim kode komputer Anda (misalnya BELL-XXXX-XXXX) ke server ASKER di Cloudflare untuk mengecek apakah donasinya sudah masuk. Cloudflare dapat memproses alamat IP Anda. Server menyimpan kode, waktu, dan nominal. Untuk donasi tanpa kode, nama dan pesannya juga disimpan, paling lama sekitar 90 hari. ASKER menerima pemberitahuan donasi lewat Telegram, berisi nama, nominal, dan pesannya."
    ],
    [
+    "Rating dan ulasan",
+    "Sebelum mengajak Anda memberi rating, BELLin mengirim kode komputer Anda (misalnya BELL-XXXX-XXXX) ke server ASKER di Cloudflare untuk mengecek apakah rating sudah pernah diberikan. Kalau Anda memberi rating, kode itu dikirim bersama jumlah bintang, ulasan, dan nama yang Anda isi. Jika memilih anonim, nama tidak dikirim. Bintang, nama, dan ulasannya tampil di situs ASKER, dan ASKER menerima pemberitahuannya lewat Telegram. Kode dipakai supaya satu komputer hanya menilai satu kali; server hanya menyimpan sidiknya. Alamat IP tidak disimpan, hanya sidik harian untuk mencegah spam. Untuk menghapus ulasan, hubungi ASKER."
+   ],
+   [
     "Menghapus data",
     "Hapus folder data BELLin. Lokasinya bisa dibuka dari menu Pengaturan."
    ]
@@ -524,6 +540,10 @@
     "Lantunin mengirim kode perangkat Anda (misalnya LANT-XXXX-XXXX) ke server ASKER di Cloudflare untuk mengecek apakah donasinya sudah masuk. Cloudflare dapat memproses alamat IP Anda. Server menyimpan kode, waktu, dan nominal. Untuk donasi tanpa kode, nama dan pesannya juga disimpan, paling lama sekitar 90 hari. ASKER menerima pemberitahuan donasi lewat Telegram, berisi nama, nominal, dan pesannya."
    ],
    [
+    "Rating dan ulasan",
+    "Sebelum mengajak Anda memberi rating, Lantunin mengirim kode perangkat Anda (misalnya LANT-XXXX-XXXX) ke server ASKER di Cloudflare untuk mengecek apakah rating sudah pernah diberikan. Kalau Anda memberi rating, kode itu dikirim bersama jumlah bintang, ulasan, dan nama yang Anda isi. Jika memilih anonim, nama tidak dikirim. Bintang, nama, dan ulasannya tampil di situs ASKER, dan ASKER menerima pemberitahuannya lewat Telegram. Kode dipakai supaya satu perangkat hanya menilai satu kali; server hanya menyimpan sidiknya. Alamat IP tidak disimpan, hanya sidik harian untuk mencegah spam. Untuk menghapus ulasan, hubungi ASKER."
+   ],
+   [
     "Menghapus data",
     "Bersihkan data situs di browser, atau hapus aplikasinya dari HP."
    ]
@@ -574,6 +594,10 @@
    [
     "Infaq",
     "Aplikasi mengirim kode perangkat Anda (misalnya QURN-XXXX-XXXX) ke server ASKER di Cloudflare untuk mengecek apakah infaqnya sudah masuk. Cloudflare dapat memproses alamat IP Anda. Server menyimpan kode, waktu, dan nominal. Untuk infaq tanpa kode, nama dan pesannya juga disimpan, paling lama sekitar 90 hari. ASKER menerima pemberitahuan infaq lewat Telegram, berisi nama, nominal, dan pesannya. Pembayarannya dilakukan di situs Saweria dan mengikuti kebijakan privasi Saweria."
+   ],
+   [
+    "Rating dan ulasan",
+    "Sebelum mengajak Anda memberi rating, aplikasi mengirim kode perangkat Anda (misalnya QURN-XXXX-XXXX) ke server ASKER di Cloudflare untuk mengecek apakah rating sudah pernah diberikan. Kalau Anda memberi rating, kode itu dikirim bersama jumlah bintang, ulasan, dan nama yang Anda isi. Jika memilih anonim, nama tidak dikirim. Bintang, nama, dan ulasannya tampil di situs ASKER, dan ASKER menerima pemberitahuannya lewat Telegram. Kode dipakai supaya satu perangkat hanya menilai satu kali; server hanya menyimpan sidiknya. Alamat IP tidak disimpan, hanya sidik harian untuk mencegah spam. Untuk menghapus ulasan, hubungi ASKER."
    ],
    [
     "Menghapus data",
