@@ -216,6 +216,10 @@
     "Kabar cucian diteruskan ke WhatsApp setelah Anda menekan tombolnya."
    ],
    [
+    "Donasi",
+    "PinaWash mengirim kode perangkat Anda (misalnya WASH-XXXX-XXXX) ke server ASKER di Cloudflare untuk mengecek apakah donasinya sudah masuk. Cloudflare dapat memproses alamat IP Anda. Server menyimpan kode, waktu, dan nominal. Untuk donasi tanpa kode, nama dan pesannya juga disimpan, paling lama sekitar 90 hari. ASKER menerima pemberitahuan donasi lewat Telegram, berisi nama, nominal, dan pesannya. Data pelanggan dan order tidak ikut dikirim."
+   ],
+   [
     "Menghapus data",
     "Hapus data dari aplikasi, atau hapus aplikasinya dari perangkat. Data yang tidak dibackup tidak bisa dikembalikan."
    ]
@@ -266,6 +270,10 @@
    [
     "Kamera",
     "Kamera dipakai untuk memindai label QR dan melampirkan foto, setelah pengguna mengizinkannya."
+   ],
+   [
+    "Donasi",
+    "Saat admin membuka aplikasi, browsernya mengirim kode server PinaIT Anda (misalnya PNIT-XXXX-XXXX) ke server ASKER di Cloudflare untuk mengecek apakah donasinya sudah masuk. Cloudflare dapat memproses alamat IP Anda. Server menyimpan kode, waktu, dan nominal. Untuk donasi tanpa kode, nama dan pesannya juga disimpan, paling lama sekitar 90 hari. ASKER menerima pemberitahuan donasi lewat Telegram, berisi nama, nominal, dan pesannya. Data perusahaan tidak ikut dikirim."
    ]
   ],
   "keamanan": [
@@ -444,6 +452,10 @@
     "BELLin menghubungi GitHub untuk memeriksa versi baru saat dibuka dan setiap 6 jam. GitHub dapat mencatat alamat IP komputer."
    ],
    [
+    "Donasi",
+    "BELLin mengirim kode komputer Anda (misalnya BELL-XXXX-XXXX) ke server ASKER di Cloudflare untuk mengecek apakah donasinya sudah masuk. Cloudflare dapat memproses alamat IP Anda. Server menyimpan kode, waktu, dan nominal. Untuk donasi tanpa kode, nama dan pesannya juga disimpan, paling lama sekitar 90 hari. ASKER menerima pemberitahuan donasi lewat Telegram, berisi nama, nominal, dan pesannya."
+   ],
+   [
     "Menghapus data",
     "Hapus folder data BELLin. Lokasinya bisa dibuka dari menu Pengaturan."
    ]
@@ -496,6 +508,10 @@
     "Kata pencarian dan pemutaran video diproses oleh YouTube, yang dapat mencatat alamat IP dan memakai cookie sesuai kebijakan privasi Google."
    ],
    [
+    "Donasi",
+    "Lantunin mengirim kode perangkat Anda (misalnya LANT-XXXX-XXXX) ke server ASKER di Cloudflare untuk mengecek apakah donasinya sudah masuk. Cloudflare dapat memproses alamat IP Anda. Server menyimpan kode, waktu, dan nominal. Untuk donasi tanpa kode, nama dan pesannya juga disimpan, paling lama sekitar 90 hari. ASKER menerima pemberitahuan donasi lewat Telegram, berisi nama, nominal, dan pesannya."
+   ],
+   [
     "Menghapus data",
     "Bersihkan data situs di browser, atau hapus aplikasinya dari HP."
    ]
@@ -545,7 +561,7 @@
    ],
    [
     "Infaq",
-    "Infaq dibayar di situs Saweria. Data yang Anda isi di sana mengikuti kebijakan privasi Saweria."
+    "Aplikasi mengirim kode perangkat Anda (misalnya QURN-XXXX-XXXX) ke server ASKER di Cloudflare untuk mengecek apakah infaqnya sudah masuk. Cloudflare dapat memproses alamat IP Anda. Server menyimpan kode, waktu, dan nominal. Untuk infaq tanpa kode, nama dan pesannya juga disimpan, paling lama sekitar 90 hari. ASKER menerima pemberitahuan infaq lewat Telegram, berisi nama, nominal, dan pesannya. Pembayarannya dilakukan di situs Saweria dan mengikuti kebijakan privasi Saweria."
    ],
    [
     "Menghapus data",
